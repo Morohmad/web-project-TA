@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clustering Bandara</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+
+<body>
+  <noscript>
+    <div style="padding:12px; background:#fee2e2; color:#7f1d1d; text-align:center;">
+    </div>
+  </noscript>
+
+  <div class="header">
+    <h1>
+      KLASTERISASI BANDARA DI INDONESIA BERDASARKAN LALU LINTAS ANGKUTAN UDARA DOMESTIK
+      <br />
+      MENGGUNAKAN ALGORITMA K-MEANS
+    </h1>
+  </div>
+
+  <div class="page-wrapper">
+
+    <section id="section-1" style="margin-bottom: 32px;">
+      <h3>Prediksi Klaster Bandara (File CSV/Excel)</h3>
+
+      <form id="form-tambah" autocomplete="off">
+        <div class="form-grid">
+          <div class="form-group" style="grid-column: 1 / -1;">
+            <label for="file-input">Upload CSV / Excel</label>
+            <input type="file" id="file-input" accept=".csv,.xlsx,.xls" />
+          </div>
+
+          <div class="form-actions" style="grid-column: 1 / -1; margin-top: 10px;">
+            <button type="submit" class="btn-enter">Upload &amp; Prediksi</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="charts-row">
+        <div class="chart-wrapper pca-wrapper">
+          <div class="chart-title">Visualisasi PCA Hasil Klaster</div>
+          <canvas id="pcaChart"></canvas>
+        </div>
+
+        <div class="chart-wrapper bar-wrapper">
+          <div class="chart-title">Distribusi Bandara per Kategori Klaster</div>
+          <canvas id="clusterBarChart"></canvas>
+        </div>
+      </div>
+
+      <div class="explain-row">
+        <div id="pca-explain" class="explain-box" style="display:none;"></div>
+        <div id="bar-explain" class="explain-box" style="display:none;"></div>
+      </div>
+
+      <div style="margin-top: 12px;">
+        <div class="table-header-row">
+          <h4>Tabel Hasil Klaster</h4>
+
+          <div class="table-length-control">
+            <span>Tampilkan</span>
+            <span class="pill">10</span>
+            <span>baris</span>
+
+            <div class="pager">
+              <button id="btn-prev" type="button" class="btn-secondary">&lt;</button>
+              <span id="page-info" class="page-info">1 / 1</span>
+              <button id="btn-next" type="button" class="btn-secondary">&gt;</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="table-explain" class="explain-box explain-wide" style="display:none;"></div>
+
+        <div class="table-container">
+          <table id="tabel-hasil" border="1" cellspacing="0" cellpadding="6">
+            <thead>
+              <tr>
+                <th>Provinsi</th>
+                <th>Bandara</th>
+                <th>Tahun</th>
+                <th>Pesawat</th>
+                <th>Penumpang</th>
+                <th>Bagasi</th>
+                <th>Kode Cluster</th>
+                <th>Keterangan</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-2">
+      <h3>Pola Klaster Bandara</h3>
+
+      <div class="top-filters">
+        <div class="filter-box">
+          <label for="provinsi-select">Provinsi</label>
+          <select id="provinsi-select">
+            <option value="">-- Pilih Provinsi --</option>
+            {% for p in provinsi_list %}
+              <option value="{{ p }}">{{ p }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="filter-box">
+          <label for="bandara-select">Bandara</label>
+          <select id="bandara-select">
+            <option value="">-- Pilih Bandara --</option>
+          </select>
+        </div>
+
+        <div class="filter-box">
+          <label for="mode-select">Mode Tampilan</label>
+          <select id="mode-select">
+            <option value="per-bandara">Per Bandara</option>
+            <option value="semua">Semua Bandara di Provinsi</option>
+          </select>
+        </div>
+
+        <div class="filter-box" style="max-width: 150px;">
+          <label>&nbsp;</label>
+          <button id="btn-tampilkan" type="button" class="btn-enter" style="width: 100%;">
+            Tampilkan Grafik
+          </button>
+        </div>
+      </div>
+
+      <div class="chart-wrapper">
+        <div class="chart-title">Pola Klaster Bandara per Tahun</div>
+        <canvas id="clusterChart"></canvas>
+      </div>
+
+      <div id="line-explain" class="explain-box explain-wide" style="display:none; margin-top: 12px;"></div>
+    </section>
+
+    <div class="bottom-actions">
+      <button id="btn-reset" type="button" class="btn-secondary">Reset</button>
+      <button id="btn-dl-cluster" type="button" class="btn-enter">Download Hasil Cluster (CSV)</button>
+      <button id="btn-dl-transition" type="button" class="btn-enter">Download Pola Cluster per Tahun (CSV)</button>
+    </div>
+
+  </div>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
