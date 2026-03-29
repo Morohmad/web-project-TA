@@ -8,8 +8,8 @@ from sklearn.decomposition import PCA
 app = Flask(__name__)
 
 # LOAD MODEL & SCALER
-MODEL_PATH  = r"Website\kmeans_model.pkl"
-SCALER_PATH = r"Website\scaler.pkl"
+MODEL_PATH  = r"web-project-TA\kmeans_model.pkl"
+SCALER_PATH = r"web-project-TA\scaler.pkl"
 
 kmeans = None
 scaler = None
