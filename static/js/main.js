@@ -483,17 +483,17 @@ function renderChart(labels, datasets) {
       responsive: true, maintainAspectRatio: false,
       spanGaps: true,
       scales: {
-        y: {
-          min: -0.5,
-          max: 2.5,
-          ticks: {
-            stepSize: 1,
-            callback: (value) => {
-              const originalCluster = reverseMapping[value];
-              return originalCluster !== undefined ? `${originalCluster} (${kodeToLabel[originalCluster]})` : value;
-            }
+       y: {
+        min: 0,
+        max: 2,
+        ticks: {
+          stepSize: 1,
+          callback: (value) => {
+            const originalCluster = reverseMapping[value];
+            return `${originalCluster} (${kodeToLabel[originalCluster]})`;
           }
         }
+      }
       },
       plugins: { 
         legend: { display: true },
