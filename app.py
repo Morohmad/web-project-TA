@@ -1,3 +1,4 @@
+#import library
 from flask import Flask, render_template, request, jsonify, Response
 import pandas as pd
 import numpy as np
@@ -24,7 +25,7 @@ else:
 DEFAULT_FEATURES = ["pesawat", "penumpang", "bagasi"]
 USE_LOG1P = True 
 
-# IN-MEMORY STORAGE
+# IN-MEMORY STORAGE (penyimpanan sementara)
 DATA_CACHE = pd.DataFrame(columns=[
     "provinsi", "nama_bandara", "tahun",
     "pesawat", "penumpang", "bagasi",
@@ -66,6 +67,7 @@ def build_cluster_mapping(kmeans_model):
 cluster_index_to_kode, cluster_index_to_text = build_cluster_mapping(kmeans)
 
 # HELPERS
+# baca upload file
 def read_uploaded_file(file_storage):
     fname = (file_storage.filename or "").lower()
     if fname.endswith(".csv"):
@@ -74,18 +76,21 @@ def read_uploaded_file(file_storage):
         return pd.read_excel(file_storage)
     raise ValueError("Format file harus .csv, .xlsx, atau .xls.")
 
+# cek kolom wajib
 def ensure_required_columns(df):
     required_cols = ["provinsi", "nama_bandara", "tahun"] + DEFAULT_FEATURES
     missing = [c for c in required_cols if c not in df.columns]
     if missing:
         raise ValueError(f"Kolom wajib tidak ada: {', '.join(missing)}")
 
+# membersihkan & mengubah numerik
 def clean_numeric_series(s: pd.Series) -> pd.Series:
     return pd.to_numeric(
         s.astype(str).str.replace(",", "", regex=False).str.strip(),
         errors="coerce"
     )
 
+# respon download csv
 def csv_response(df: pd.DataFrame, filename: str):
     csv_str = df.to_csv(index=False, encoding="utf-8-sig")
     return Response(
@@ -126,6 +131,7 @@ def cluster_transition():
     out = [{"tahun": int(r["tahun"]), "cluster": int(r["kode_cluster"])} for _, r in df.iterrows()]
     return jsonify(out)
 
+# prediksi file
 @app.route("/api/predict_file", methods=["POST"])
 def predict_file():
     global DATA_CACHE, LAST_RESULTS
@@ -182,10 +188,12 @@ def predict_file():
     except Exception as e:
         return jsonify({"error": str(e)}), 400
 
+# simpan hasil
 @app.route("/api/commit_file", methods=["POST"])
 def commit_file():
     return jsonify({"status": "ok"})
 
+# reset data
 @app.route("/api/reset_file", methods=["POST"])
 def reset_file():
     global DATA_CACHE, LAST_RESULTS
