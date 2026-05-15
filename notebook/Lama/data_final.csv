@@ -1,0 +1,1951 @@
+provinsi,nama_bandara,tahun,pesawat,penumpang,bagasi,barang,pos
+Aceh,Alas Lauser,2015,70,539,2124,0,0
+Aceh,Alas Lauser,2016,522,17202,101304,1690,0
+Aceh,Alas Lauser,2017,312,1379,3804,0,0
+Aceh,Alas Lauser,2018,204,1906,12605,0,0
+Aceh,Alas Lauser,2019,74,719,4550,0,0
+Aceh,Alas Lauser,2020,85,415,2809,0,0
+Aceh,Alas Lauser,2021,104,692,4302,0,0
+Aceh,Alas Lauser,2022,218,1912,11958,0,0
+Aceh,Alas Lauser,2023,209,1987,14378,13,0
+Aceh,Blangkejeren,2015,0,0,0,0,0
+Aceh,Blangkejeren,2016,0,0,0,0,0
+Aceh,Blangkejeren,2017,0,0,0,0,0
+Aceh,Blangkejeren,2018,179,695,4869,0,0
+Aceh,Blangkejeren,2019,140,565,4178,0,0
+Aceh,Blangkejeren,2020,182,387,5368,0,0
+Aceh,Blangkejeren,2021,195,468,7530,0,0
+Aceh,Blangkejeren,2022,102,401,3149,0,0
+Aceh,Blangkejeren,2023,102,710,4309,0,0
+Aceh,Cut Nyak Dhien,2015,1634,48519,289812,8328,0
+Aceh,Cut Nyak Dhien,2016,1290,46507,260966,31526,0
+Aceh,Cut Nyak Dhien,2017,1310,45283,280496,5193,0
+Aceh,Cut Nyak Dhien,2018,1268,37799,212705,5260,0
+Aceh,Cut Nyak Dhien,2019,982,36519,107793,13784,0
+Aceh,Cut Nyak Dhien,2020,246,10609,32665,3874,0
+Aceh,Cut Nyak Dhien,2021,36,1702,8506,0,0
+Aceh,Cut Nyak Dhien,2022,252,13616,79060,0,0
+Aceh,Cut Nyak Dhien,2023,329,15188,86980,0,0
+Aceh,Kuala Batu,2015,644,3474,22213,1464,1
+Aceh,Kuala Batu,2016,670,4064,27468,2289,118
+Aceh,Kuala Batu,2017,390,3264,21732,0,0
+Aceh,Kuala Batu,2018,352,2591,20677,0,0
+Aceh,Kuala Batu,2019,72,409,2629,0,0
+Aceh,Kuala Batu,2020,90,161,1082,0,0
+Aceh,Kuala Batu,2021,104,210,1179,0,0
+Aceh,Kuala Batu,2022,0,0,0,0,0
+Aceh,Kuala Batu,2023,0,0,0,0,0
+Aceh,Lasikin,2015,1872,23257,181226,22754,774
+Aceh,Lasikin,2016,1294,44893,315723,9920,498
+Aceh,Lasikin,2017,1088,40215,304889,12079,210
+Aceh,Lasikin,2018,1008,39080,281492,2864,100
+Aceh,Lasikin,2019,922,36588,173658,2860,11
+Aceh,Lasikin,2020,532,13648,45433,9703,14
+Aceh,Lasikin,2021,629,9037,34373,82931,0
+Aceh,Lasikin,2022,874,13947,57167,90232,0
+Aceh,Lasikin,2023,732,16212,122468,68437,0
+Aceh,Maimun Saleh,2015,224,8920,0,0,0
+Aceh,Maimun Saleh,2016,194,6751,0,0,0
+Aceh,Maimun Saleh,2017,472,16413,113959,0,0
+Aceh,Maimun Saleh,2018,378,13194,99522,0,0
+Aceh,Maimun Saleh,2019,6,11,0,0,0
+Aceh,Maimun Saleh,2020,0,0,0,0,0
+Aceh,Maimun Saleh,2021,0,0,0,0,0
+Aceh,Maimun Saleh,2022,14,648,0,0,0
+Aceh,Maimun Saleh,2023,17,0,1200,5068,0
+Aceh,Malikussaleh,2015,728,28732,214292,0,0
+Aceh,Malikussaleh,2016,994,46954,52705,0,0
+Aceh,Malikussaleh,2017,472,16413,113959,0,0
+Aceh,Malikussaleh,2018,920,53746,357170,0,0
+Aceh,Malikussaleh,2019,774,35414,168934,0,0
+Aceh,Malikussaleh,2020,417,18284,88761,26044,0
+Aceh,Malikussaleh,2021,249,12381,76450,38528,0
+Aceh,Malikussaleh,2022,531,29506,216476,18397,0
+Aceh,Malikussaleh,2023,676,34702,237666,6937,3
+Aceh,Rembele,2015,286,2314,12806,0,0
+Aceh,Rembele,2016,442,13424,73162,0,0
+Aceh,Rembele,2017,676,32337,230132,0,0
+Aceh,Rembele,2018,682,30068,214907,0,0
+Aceh,Rembele,2019,618,20954,66971,0,0
+Aceh,Rembele,2020,184,5360,13146,0,0
+Aceh,Rembele,2021,140,1400,4770,9041,0
+Aceh,Rembele,2022,278,6211,36329,0,0
+Aceh,Rembele,2023,20,220,0,1380,0
+Aceh,Sultan Iskandar Muda,2015,4737,613455,0,3740367,129827
+Aceh,Sultan Iskandar Muda,2016,7269,790754,5784910,4001157,79998
+Aceh,Sultan Iskandar Muda,2017,7269,950650,7767010,5047901,97529
+Aceh,Sultan Iskandar Muda,2018,8428,966976,7271113,5810389,254217
+Aceh,Sultan Iskandar Muda,2019,8161,695654,4021965,5040420,69218
+Aceh,Sultan Iskandar Muda,2020,5878,317702,1734652,5019545,134
+Aceh,Sultan Iskandar Muda,2021,3906,318909,2302614,7413012,52
+Aceh,Sultan Iskandar Muda,2022,6287,414852,3508961,7013535,0
+Aceh,Sultan Iskandar Muda,2023,6049,576506,4350426,6835915,213
+Aceh,Syekh Hamzah Fanshuri,2015,12,80,415,0,0
+Aceh,Syekh Hamzah Fanshuri,2016,0,0,0,0,0
+Aceh,Syekh Hamzah Fanshuri,2017,0,0,0,0,0
+Aceh,Syekh Hamzah Fanshuri,2018,86,109,830,0,0
+Aceh,Syekh Hamzah Fanshuri,2019,0,0,0,0,0
+Aceh,Syekh Hamzah Fanshuri,2020,0,0,0,0,0
+Aceh,Syekh Hamzah Fanshuri,2021,0,0,0,0,0
+Aceh,Syekh Hamzah Fanshuri,2022,0,0,0,0,0
+Aceh,Syekh Hamzah Fanshuri,2023,2,9,86,10,0
+Aceh,Teuku Cut Ali,2015,196,1035,6489,25,0
+Aceh,Teuku Cut Ali,2016,262,1112,7475,0,0
+Aceh,Teuku Cut Ali,2017,136,762,4659,0,0
+Aceh,Teuku Cut Ali,2018,90,361,2499,0,0
+Aceh,Teuku Cut Ali,2019,2,6,0,0,0
+Aceh,Teuku Cut Ali,2020,0,0,0,0,0
+Aceh,Teuku Cut Ali,2021,0,0,0,0,0
+Aceh,Teuku Cut Ali,2022,0,0,0,0,0
+Aceh,Teuku Cut Ali,2023,98,309,1726,0,0
+Bali,I Gusti Ngurah Rai,2015,73883,8467946,69557751,14631159,1043294
+Bali,I Gusti Ngurah Rai,2016,80285,9966018,80697386,22997542,836446
+Bali,I Gusti Ngurah Rai,2017,80285,10056311,80935926,29388573,11008
+Bali,I Gusti Ngurah Rai,2018,81950,11108351,87189073,30777773,128563
+Bali,I Gusti Ngurah Rai,2019,88561,9930322,67275989,51414265,14404
+Bali,I Gusti Ngurah Rai,2020,81264,3510931,23475077,24048476,146033
+Bali,I Gusti Ngurah Rai,2021,34894,3704607,31105226,27601578,561351
+Bali,I Gusti Ngurah Rai,2022,61226,7857070,68557591,22997945,725060
+Bali,I Gusti Ngurah Rai,2023,72997,9918573,83112364,23758729,462388
+Banten,Pondok Cabe,2023,307,8019,10730,196,9
+Banten,Soekarno - Hatta,2015,301696,39954062,0,288410185,1946909
+Banten,Soekarno - Hatta,2016,327232,42604662,318041166,270836353,734891
+Banten,Soekarno - Hatta,2017,327232,45553297,353334024,276570981,827416
+Banten,Soekarno - Hatta,2018,354404,47279068,342939373,331961737,852144
+Banten,Soekarno - Hatta,2019,365428,37424434,211341639,229340708,131053
+Banten,Soekarno - Hatta,2020,294064,14857428,97032551,165982805,204091
+Banten,Soekarno - Hatta,2021,166505,16184128,130532002,295842137,7770
+Banten,Soekarno - Hatta,2022,257398,31683255,264455706,365255621,395
+Banten,Soekarno - Hatta,2023,266333,35401202,291791362,301135652,2581
+Bengkulu,Enggano,2015,0,0,0,0,0
+Bengkulu,Enggano,2016,0,0,0,0,0
+Bengkulu,Enggano,2017,0,0,0,0,0
+Bengkulu,Enggano,2018,0,0,0,0,0
+Bengkulu,Enggano,2019,0,0,0,0,0
+Bengkulu,Enggano,2020,144,1131,5085,316,0
+Bengkulu,Enggano,2021,210,1722,9949,0,0
+Bengkulu,Enggano,2022,202,1910,10250,0,0
+Bengkulu,Enggano,2023,210,2171,11981,0,0
+Bengkulu,Fatmawati - Soekarno,2015,0,591320,5722232,2827076,83440
+Bengkulu,Fatmawati - Soekarno,2016,0,399642,4034249,1918676,175119
+Bengkulu,Fatmawati - Soekarno,2017,5922,399642,2616553,1320413,74821
+Bengkulu,Fatmawati - Soekarno,2018,3689,1065479,7154776,4195382,121685
+Bengkulu,Fatmawati - Soekarno,2019,9719,774305,3441135,3656394,39797
+Bengkulu,Fatmawati - Soekarno,2020,7997,328693,2524,1795769,0
+Bengkulu,Fatmawati - Soekarno,2021,3314,323595,2105,1243506,0
+Bengkulu,Fatmawati - Soekarno,2022,4440,533309,2769712,1501085,100
+Bengkulu,Fatmawati - Soekarno,2023,4651,607343,4428776,1661752,305
+Bengkulu,Muko - Muko,2015,8,0,0,0,0
+Bengkulu,Muko - Muko,2016,288,1324,3122,3325,0
+Bengkulu,Muko - Muko,2017,892,3136,14293,5286,0
+Bengkulu,Muko - Muko,2018,414,3361,13219,1642,0
+Bengkulu,Muko - Muko,2019,430,1164,6230,550,0
+Bengkulu,Muko - Muko,2020,288,786,4468,342,0
+Bengkulu,Muko - Muko,2021,420,852,4656,0,0
+Bengkulu,Muko - Muko,2022,252,2111,11997,0,0
+Bengkulu,Muko - Muko,2023,414,3253,20180,0,0
+DKI Jakarta,Halim Perdanakusuma,2015,27747,2955332,0,4275208,0
+DKI Jakarta,Halim Perdanakusuma,2016,51942,5588431,34110868,7953708,10
+DKI Jakarta,Halim Perdanakusuma,2017,51942,6743017,40983023,23053419,16337
+DKI Jakarta,Halim Perdanakusuma,2018,63745,7282193,42480945,30287448,42210
+DKI Jakarta,Halim Perdanakusuma,2019,63430,6036217,35291549,29427473,11578
+DKI Jakarta,Halim Perdanakusuma,2020,58804,3511259,13198949,52763947,0
+DKI Jakarta,Halim Perdanakusuma,2021,32970,1489820,11636338,76782319,0
+DKI Jakarta,Halim Perdanakusuma,2022,15507,976688,5903381,21821402,0
+DKI Jakarta,Halim Perdanakusuma,2023,41745,3652830,22043554,45230302,0
+Daerah Istimewa Yogyakarta,Adi Sutjipto,2015,46392,6012696,42956906,18035760,74458
+Daerah Istimewa Yogyakarta,Adi Sutjipto,2016,50839,6798918,47330459,20023782,248
+Daerah Istimewa Yogyakarta,Adi Sutjipto,2017,50839,7344772,50864847,18884223,25
+Daerah Istimewa Yogyakarta,Adi Sutjipto,2018,54237,7982277,54652761,22315327,118
+Daerah Istimewa Yogyakarta,Adi Sutjipto,2019,59116,6431895,36090095,19962899,0
+Daerah Istimewa Yogyakarta,Adi Sutjipto,2020,51952,1450373,7401845,3728174,0
+Daerah Istimewa Yogyakarta,Adi Sutjipto,2021,3122,136579,685120,26378,0
+Daerah Istimewa Yogyakarta,Adi Sutjipto,2022,2837,103705,527470,25463,0
+Daerah Istimewa Yogyakarta,Adi Sutjipto,2023,43671,158840,780498,108411,0
+Daerah Istimewa Yogyakarta,Kulon Progo,2015,0,0,0,0,0
+Daerah Istimewa Yogyakarta,Kulon Progo,2016,0,0,0,0,0
+Daerah Istimewa Yogyakarta,Kulon Progo,2017,0,0,0,0,0
+Daerah Istimewa Yogyakarta,Kulon Progo,2018,0,0,0,0,0
+Daerah Istimewa Yogyakarta,Kulon Progo,2019,0,281782,1499503,0,0
+Daerah Istimewa Yogyakarta,Kulon Progo,2020,3090,995067,4982162,6459947,0
+Daerah Istimewa Yogyakarta,Kulon Progo,2021,11694,1408650,9320511,6776250,0
+Daerah Istimewa Yogyakarta,Kulon Progo,2022,20602,2891194,22464350,8056745,0
+Daerah Istimewa Yogyakarta,Kulon Progo,2023,27405,3892425,29293734,11475793,6
+Gorontalo,Djalaluddin,2015,4949,482104,4722181,2696688,112153
+Gorontalo,Djalaluddin,2016,5533,573369,4872165,2671727,129218
+Gorontalo,Djalaluddin,2017,6767,647757,5518391,4252362,182084
+Gorontalo,Djalaluddin,2018,6642,648111,6907035,4672631,0
+Gorontalo,Djalaluddin,2019,4935,495551,2914001,3808521,1224
+Gorontalo,Djalaluddin,2020,2463,224998,1190172,2365132,0
+Gorontalo,Djalaluddin,2021,1807,163777,1239584,1929767,0
+Gorontalo,Djalaluddin,2022,3114,295921,2844804,4699575,2
+Gorontalo,Djalaluddin,2023,3539,335914,3240124,4217264,689
+Jambi,Depati Parbo,2015,245,2138,13297,1681,0
+Jambi,Depati Parbo,2016,250,2689,15901,2037,0
+Jambi,Depati Parbo,2017,904,13924,75109,19531,0
+Jambi,Depati Parbo,2018,684,26890,144452,20509,0
+Jambi,Depati Parbo,2019,620,20585,39609,3874,0
+Jambi,Depati Parbo,2020,172,4895,5765,0,0
+Jambi,Depati Parbo,2021,10,121,6,0,0
+Jambi,Depati Parbo,2022,48,452,3178,1891,0
+Jambi,Depati Parbo,2023,14,105,0,0,0
+Jambi,Muara Bungo,2015,152,4326,32621,0,0
+Jambi,Muara Bungo,2016,412,21112,178161,0,0
+Jambi,Muara Bungo,2017,1304,68072,512351,12842,0
+Jambi,Muara Bungo,2018,4808,106977,759522,30392,0
+Jambi,Muara Bungo,2019,4408,98019,585055,108051,0
+Jambi,Muara Bungo,2020,1032,18517,101719,80347,0
+Jambi,Muara Bungo,2021,46,1670,13936,50,0
+Jambi,Muara Bungo,2022,252,24350,197500,1410,0
+Jambi,Muara Bungo,2023,282,25710,205996,1880,0
+Jambi,Sultan Thaha,2015,9486,1168219,0,6088310,0
+Jambi,Sultan Thaha,2016,13636,1635364,10897308,7110868,1522
+Jambi,Sultan Thaha,2017,13636,1738936,12237648,9110049,267646
+Jambi,Sultan Thaha,2018,17404,1763369,13313065,9467087,433558
+Jambi,Sultan Thaha,2019,17322,1369291,6580555,8544106,72125
+Jambi,Sultan Thaha,2020,15332,541764,4973205,2692696,382
+Jambi,Sultan Thaha,2021,5518,422523,1199858,3688279,0
+Jambi,Sultan Thaha,2022,7332,834510,5963651,3958124,0
+Jambi,Sultan Thaha,2023,8220,987447,7018714,3458353,0
+Jawa Barat,Cakrabhuwana,2015,4210,0,0,0,0
+Jawa Barat,Cakrabhuwana,2016,1696,0,0,0,0
+Jawa Barat,Cakrabhuwana,2017,1362,0,0,0,0
+Jawa Barat,Cakrabhuwana,2018,399,0,0,0,0
+Jawa Barat,Cakrabhuwana,2019,14461,241,0,0,0
+Jawa Barat,Cakrabhuwana,2020,5197,27,0,9533,0
+Jawa Barat,Cakrabhuwana,2021,1058,85,0,0,0
+Jawa Barat,Cakrabhuwana,2022,1196,64,0,0,0
+Jawa Barat,Cakrabhuwana,2023,3425,0,0,0,6
+Jawa Barat,Husein Sastranegara,2015,20563,2490203,0,6401393,468
+Jawa Barat,Husein Sastranegara,2016,22070,2841587,44225640,8786520,3805
+Jawa Barat,Husein Sastranegara,2017,22070,2850088,21622362,13299984,20429
+Jawa Barat,Husein Sastranegara,2018,4595,3155918,23336334,18201426,10543
+Jawa Barat,Husein Sastranegara,2019,27450,1599440,8146333,8242386,2057
+Jawa Barat,Husein Sastranegara,2020,19490,358981,1619982,2888931,0
+Jawa Barat,Husein Sastranegara,2021,5944,398590,3070801,3750269,0
+Jawa Barat,Husein Sastranegara,2022,6529,700072,6609547,3314784,0
+Jawa Barat,Husein Sastranegara,2023,6145,734046,6763797,4154008,0
+Jawa Barat,Kertajati,2015,0,0,0,0,0
+Jawa Barat,Kertajati,2016,0,0,0,0,0
+Jawa Barat,Kertajati,2017,0,0,0,0,0
+Jawa Barat,Kertajati,2018,0,34326,200631,0,0
+Jawa Barat,Kertajati,2019,434,457344,1368050,626853,3348
+Jawa Barat,Kertajati,2020,4296,120409,330310,481779,0
+Jawa Barat,Kertajati,2021,222,50,200,151958,14797
+Jawa Barat,Kertajati,2022,1186,526,3703,6259360,0
+Jawa Barat,Kertajati,2023,1056,93455,816267,461367,0
+Jawa Barat,Nusawiru,2015,1186,2295,20302,14902,0
+Jawa Barat,Nusawiru,2016,1186,2295,20302,14902,0
+Jawa Barat,Nusawiru,2017,0,0,0,0,0
+Jawa Barat,Nusawiru,2018,0,0,0,0,0
+Jawa Barat,Nusawiru,2019,632,5320,46504,31738,3429
+Jawa Barat,Nusawiru,2020,328,2050,19207,13364,332
+Jawa Barat,Nusawiru,2021,226,1172,11866,17257,181
+Jawa Barat,Nusawiru,2022,399,2574,23368,25544,323
+Jawa Barat,Nusawiru,2023,2911,4642,38612,33779,557
+Jawa Barat,Wiriadinata,2015,0,0,0,0,0
+Jawa Barat,Wiriadinata,2016,0,0,0,0,0
+Jawa Barat,Wiriadinata,2017,0,0,0,0,0
+Jawa Barat,Wiriadinata,2018,716,34,148,0,0
+Jawa Barat,Wiriadinata,2019,710,36555,71750,0,0
+Jawa Barat,Wiriadinata,2020,158,5313,6998,9065,0
+Jawa Barat,Wiriadinata,2021,0,0,0,0,0
+Jawa Barat,Wiriadinata,2022,28,63,55,0,0
+Jawa Barat,Wiriadinata,2023,26,423,0,0,0
+Jawa Tengah,Adi Soemarmo,2015,13767,1459082,9137450,5712150,18314
+Jawa Tengah,Adi Soemarmo,2016,17112,2108505,12507040,6448090,15336
+Jawa Tengah,Adi Soemarmo,2017,17112,2657492,15884977,7708810,16289
+Jawa Tengah,Adi Soemarmo,2018,20754,2610537,15018601,8499109,3029
+Jawa Tengah,Adi Soemarmo,2019,19616,1564586,7074726,5135327,85
+Jawa Tengah,Adi Soemarmo,2020,13272,542227,2339230,2881562,0
+Jawa Tengah,Adi Soemarmo,2021,4058,427986,2385900,1856723,0
+Jawa Tengah,Adi Soemarmo,2022,6519,839666,5873491,1760859,0
+Jawa Tengah,Adi Soemarmo,2023,8714,1141027,8391561,3046120,2859
+Jawa Tengah,Dewa Daru,2015,0,0,0,0,0
+Jawa Tengah,Dewa Daru,2016,0,0,0,0,0
+Jawa Tengah,Dewa Daru,2017,402,3037,0,0,0
+Jawa Tengah,Dewa Daru,2018,604,12638,60026,0,0
+Jawa Tengah,Dewa Daru,2019,688,14885,56416,4851,0
+Jawa Tengah,Dewa Daru,2020,62,1862,270,3464,0
+Jawa Tengah,Dewa Daru,2021,0,0,0,0,0
+Jawa Tengah,Dewa Daru,2022,0,0,0,0,0
+Jawa Tengah,Dewa Daru,2023,234,1468,13364,0,0
+Jawa Tengah,Jenderal Ahmad Yani,2015,35247,3536923,21881437,14032413,193533
+Jawa Tengah,Jenderal Ahmad Yani,2016,36917,4054317,24526466,15124055,147292
+Jawa Tengah,Jenderal Ahmad Yani,2017,36917,4236414,25936374,16864073,113288
+Jawa Tengah,Jenderal Ahmad Yani,2018,37040,4925526,29494538,22111934,125998
+Jawa Tengah,Jenderal Ahmad Yani,2019,44287,3656910,18605584,15788447,19578
+Jawa Tengah,Jenderal Ahmad Yani,2020,35248,1332837,6050814,9027003,0
+Jawa Tengah,Jenderal Ahmad Yani,2021,10134,876092,4899278,6763331,0
+Jawa Tengah,Jenderal Ahmad Yani,2022,14403,1618109,11272310,6222664,0
+Jawa Tengah,Jenderal Ahmad Yani,2023,17642,2098209,14760378,9772804,302
+Jawa Tengah,Jenderal Besar Soedirman,2023,35,0,0,0,0
+Jawa Tengah,Ngloram,2023,992,1884,3627,0,0
+Jawa Tengah,Tunggul Wulung,2015,7181,9607,53083,1475,220
+Jawa Tengah,Tunggul Wulung,2016,18602,13746,77066,12668,519
+Jawa Tengah,Tunggul Wulung,2017,800,3983,24118,38275,3067
+Jawa Tengah,Tunggul Wulung,2018,978,9646,53237,1413,0
+Jawa Tengah,Tunggul Wulung,2019,15780,9354,54947,3202,0
+Jawa Tengah,Tunggul Wulung,2020,7648,1448,7243,1831,0
+Jawa Tengah,Tunggul Wulung,2021,52,441,356,200,0
+Jawa Tengah,Tunggul Wulung,2022,34,277,162,0,0
+Jawa Tengah,Tunggul Wulung,2023,5332,313,0,0,0
+Jawa Timur,Abdul Rachman Saleh,2015,5725,722827,4989254,1919906,0
+Jawa Timur,Abdul Rachman Saleh,2016,6479,859878,5751175,1826657,0
+Jawa Timur,Abdul Rachman Saleh,2017,7965,1092951,7351783,2112553,0
+Jawa Timur,Abdul Rachman Saleh,2018,10004,1332870,8753221,2435348,0
+Jawa Timur,Abdul Rachman Saleh,2019,7244,893813,5232045,815126,0
+Jawa Timur,Abdul Rachman Saleh,2020,3033,278866,1910180,201726,0
+Jawa Timur,Abdul Rachman Saleh,2021,1564,155829,1061226,138277,0
+Jawa Timur,Abdul Rachman Saleh,2022,2549,350995,2496020,160424,0
+Jawa Timur,Abdul Rachman Saleh,2023,3516,476127,3199776,271316,0
+Jawa Timur,Banyuwangi,2015,490,40660,201332,0,0
+Jawa Timur,Banyuwangi,2016,428,33387,161076,0,0
+Jawa Timur,Banyuwangi,2017,428,30289,164161,6000,0
+Jawa Timur,Banyuwangi,2018,535,318811,1319844,512837,0
+Jawa Timur,Banyuwangi,2019,7124,266281,1363172,342719,0
+Jawa Timur,Banyuwangi,2020,4419,166071,591165,270409,0
+Jawa Timur,Banyuwangi,2021,1897,58686,307207,141277,0
+Jawa Timur,Banyuwangi,2022,2716,108252,657052,146236,0
+Jawa Timur,Banyuwangi,2023,3810,153539,986441,112170,0
+Jawa Timur,Harun Thohir,2015,0,0,0,0,0
+Jawa Timur,Harun Thohir,2016,0,0,0,0,0
+Jawa Timur,Harun Thohir,2017,252,2598,15297,1901,0
+Jawa Timur,Harun Thohir,2018,440,4553,24853,3036,0
+Jawa Timur,Harun Thohir,2019,392,2585,16756,0,0
+Jawa Timur,Harun Thohir,2020,451,3505,21677,0,0
+Jawa Timur,Harun Thohir,2021,678,4735,25707,0,0
+Jawa Timur,Harun Thohir,2022,628,5712,32953,0,0
+Jawa Timur,Harun Thohir,2023,522,5286,34138,3027,0
+Jawa Timur,Juanda,2015,122911,14553128,105645762,70287468,0
+Jawa Timur,Juanda,2016,135963,16545342,120828398,77201553,0
+Jawa Timur,Juanda,2017,135963,17009401,124771723,76127373,0
+Jawa Timur,Juanda,2018,135892,17555968,127500093,96031924,0
+Jawa Timur,Juanda,2019,141493,13399530,67255286,61751553,0
+Jawa Timur,Juanda,2020,114276,5929527,28847929,52730800,0
+Jawa Timur,Juanda,2021,53684,5367808,33494706,55608258,0
+Jawa Timur,Juanda,2022,72057,9191173,71241953,57867176,0
+Jawa Timur,Juanda,2023,83350,11908780,84250254,54653564,0
+Jawa Timur,Notohadinegoro,2015,0,0,0,0,0
+Jawa Timur,Notohadinegoro,2016,0,0,0,0,0
+Jawa Timur,Notohadinegoro,2017,0,0,0,0,0
+Jawa Timur,Notohadinegoro,2018,1416,77918,459685,69223,0
+Jawa Timur,Notohadinegoro,2019,999,37344,133685,76931,0
+Jawa Timur,Notohadinegoro,2020,176,5928,15218,19342,0
+Jawa Timur,Notohadinegoro,2021,0,0,0,0,0
+Jawa Timur,Notohadinegoro,2022,0,0,0,0,0
+Jawa Timur,Notohadinegoro,2023,91,420,2042,2233,1
+Jawa Timur,Pagerungan,2023,103,6423,37739,36184,3
+Jawa Timur,Trunojoyo,2015,213,523,1266,20406,0
+Jawa Timur,Trunojoyo,2016,193,483,1323,0,0
+Jawa Timur,Trunojoyo,2017,340,11378,49925,5271,0
+Jawa Timur,Trunojoyo,2018,831,32506,16648,162977,0
+Jawa Timur,Trunojoyo,2019,662,15506,3910,31663,0
+Jawa Timur,Trunojoyo,2020,398,5124,7155,12393,0
+Jawa Timur,Trunojoyo,2021,342,2574,13689,6256,0
+Jawa Timur,Trunojoyo,2022,690,5447,34641,0,0
+Jawa Timur,Trunojoyo,2023,1086,4424,5616,35302,3
+Kalimantan Barat,Beringin,2015,959,5405,35780,5516,0
+Kalimantan Barat,Beringin,2016,842,4916,31733,3537,0
+Kalimantan Barat,Beringin,2017,633,3916,29468,443,0
+Kalimantan Barat,Beringin,2018,728,5034,34947,4594,0
+Kalimantan Barat,Beringin,2019,731,5114,34898,1628,0
+Kalimantan Barat,Beringin,2020,376,2336,15833,0,0
+Kalimantan Barat,Beringin,2021,560,3993,24840,0,0
+Kalimantan Barat,Beringin,2022,608,22256,119882,8,0
+Kalimantan Barat,Beringin,2023,0,0,0,0,0
+Kalimantan Barat,Nangapinoh,2015,198,1824,12733,35,2
+Kalimantan Barat,Nangapinoh,2016,557,6089,35632,1337,3
+Kalimantan Barat,Nangapinoh,2017,473,1684,10980,2668,5
+Kalimantan Barat,Nangapinoh,2018,536,2604,13660,1866,8
+Kalimantan Barat,Nangapinoh,2019,6,18,0,0,0
+Kalimantan Barat,Nangapinoh,2020,0,0,0,0,0
+Kalimantan Barat,Nangapinoh,2021,2,0,0,0,0
+Kalimantan Barat,Nangapinoh,2022,0,0,0,0,0
+Kalimantan Barat,Nangapinoh,2023,4,39,0,0,0
+Kalimantan Barat,Pangsuma,2015,1216,57449,463836,46060,0
+Kalimantan Barat,Pangsuma,2016,1459,73874,590454,40300,0
+Kalimantan Barat,Pangsuma,2017,1526,80406,618897,31488,0
+Kalimantan Barat,Pangsuma,2018,2216,109311,697700,46845,0
+Kalimantan Barat,Pangsuma,2019,1393,64522,238673,1228,54
+Kalimantan Barat,Pangsuma,2020,682,29302,108017,4091,0
+Kalimantan Barat,Pangsuma,2021,252,10096,46115,626,0
+Kalimantan Barat,Pangsuma,2022,394,17269,50026,0,0
+Kalimantan Barat,Pangsuma,2023,315,13724,36843,3,14
+Kalimantan Barat,Rahadi Oesman,2015,5577,236760,1271762,254950,50306
+Kalimantan Barat,Rahadi Oesman,2016,7853,317902,1630924,84549,27289
+Kalimantan Barat,Rahadi Oesman,2017,7226,321776,1732144,79888,76240
+Kalimantan Barat,Rahadi Oesman,2018,8216,563782,3247654,250361,27165
+Kalimantan Barat,Rahadi Oesman,2019,5485,306416,1184830,65944,358
+Kalimantan Barat,Rahadi Oesman,2020,2810,137761,439629,12197,0
+Kalimantan Barat,Rahadi Oesman,2021,2209,112784,404564,80461,0
+Kalimantan Barat,Rahadi Oesman,2022,2482,145668,563128,179924,0
+Kalimantan Barat,Rahadi Oesman,2023,2468,138539,550121,229933,2
+Kalimantan Barat,Supadio,2015,23921,2628149,0,2487839,18221
+Kalimantan Barat,Supadio,2016,27806,2971073,25127478,16391062,198868
+Kalimantan Barat,Supadio,2017,27806,3491803,35070736,17399394,324946
+Kalimantan Barat,Supadio,2018,34286,3791222,32515996,23426553,821270
+Kalimantan Barat,Supadio,2019,37161,2930492,17387111,19591242,323061
+Kalimantan Barat,Supadio,2020,27567,1335385,7378485,20560154,0
+Kalimantan Barat,Supadio,2021,13086,1052240,7556033,30982899,2060
+Kalimantan Barat,Supadio,2022,20078,2122036,17646064,31723901,0
+Kalimantan Barat,Supadio,2023,19309,2334217,20214555,26112932,0
+Kalimantan Barat,Susilo,2015,1566,39876,194607,0,0
+Kalimantan Barat,Susilo,2016,1412,37651,199212,0,0
+Kalimantan Barat,Susilo,2017,1774,75382,406791,0,0
+Kalimantan Barat,Susilo,2018,2728,118797,651015,0,0
+Kalimantan Barat,Susilo,2019,1450,68840,258249,0,0
+Kalimantan Barat,Susilo,2020,0,0,0,0,0
+Kalimantan Barat,Susilo,2021,128,1501,3955,0,0
+Kalimantan Barat,Susilo,2022,321,28653,67067,0,0
+Kalimantan Barat,Susilo,2023,373,13785,64844,77,0
+Kalimantan Barat,Tebelian,2020,0,0,0,0,0
+Kalimantan Barat,Tebelian,2021,128,0,0,0,0
+Kalimantan Barat,Tebelian,2022,321,0,0,0,0
+Kalimantan Barat,Tebelian,2023,373,0,0,0,0
+Kalimantan Selatan,Bersujud,2015,0,0,0,0,0
+Kalimantan Selatan,Bersujud,2016,0,0,0,0,0
+Kalimantan Selatan,Bersujud,2017,234,9731,49786,3678,0
+Kalimantan Selatan,Bersujud,2018,3008,110032,606888,0,0
+Kalimantan Selatan,Bersujud,2019,2460,95810,184874,1857,0
+Kalimantan Selatan,Bersujud,2020,1408,29290,39930,0,0
+Kalimantan Selatan,Bersujud,2021,1772,41496,67801,265,69
+Kalimantan Selatan,Bersujud,2022,1920,49899,141339,982,69
+Kalimantan Selatan,Bersujud,2023,1528,47620,169584,1588,0
+Kalimantan Selatan,Gusti Sjamsir Alam,2015,3206,126489,623842,17492,0
+Kalimantan Selatan,Gusti Sjamsir Alam,2016,3142,140319,687493,65256,0
+Kalimantan Selatan,Gusti Sjamsir Alam,2017,2504,112830,648277,59161,0
+Kalimantan Selatan,Gusti Sjamsir Alam,2018,2700,116854,606888,47953,0
+Kalimantan Selatan,Gusti Sjamsir Alam,2019,2670,115308,572915,48603,0
+Kalimantan Selatan,Gusti Sjamsir Alam,2020,1158,36734,72261,46012,0
+Kalimantan Selatan,Gusti Sjamsir Alam,2021,1006,25659,96333,56446,0
+Kalimantan Selatan,Gusti Sjamsir Alam,2022,1358,39153,200530,91129,0
+Kalimantan Selatan,Gusti Sjamsir Alam,2023,1495,37892,173452,86737,0
+Kalimantan Selatan,Syamsudin Noor,2015,28772,3470925,23816370,22051628,0
+Kalimantan Selatan,Syamsudin Noor,2016,29673,3525737,23215736,23234505,17
+Kalimantan Selatan,Syamsudin Noor,2017,29673,3589033,24125401,23008553,0
+Kalimantan Selatan,Syamsudin Noor,2018,29282,3838972,26662698,25591376,0
+Kalimantan Selatan,Syamsudin Noor,2019,31827,3204397,15172939,20333258,0
+Kalimantan Selatan,Syamsudin Noor,2020,27419,1467945,5832343,22089325,0
+Kalimantan Selatan,Syamsudin Noor,2021,16118,1284922,6915778,26898199,0
+Kalimantan Selatan,Syamsudin Noor,2022,21262,2331865,16767300,27260844,0
+Kalimantan Selatan,Syamsudin Noor,2023,26442,2847422,20452114,26274628,0
+Kalimantan Selatan,Tanjung Warukin,2018,0,0,0,0,0
+Kalimantan Selatan,Tanjung Warukin,2019,208,6911,47948,0,0
+Kalimantan Selatan,Tanjung Warukin,2020,103,926,4980,0,0
+Kalimantan Selatan,Tanjung Warukin,2021,0,0,0,0,0
+Kalimantan Selatan,Tanjung Warukin,2022,0,0,0,0,0
+Kalimantan Selatan,Tanjung Warukin,2023,0,0,0,0,0
+Kalimantan Tengah,H. Asan,2015,3743,207126,1611821,977429,3098
+Kalimantan Tengah,H. Asan,2016,3794,193626,1385224,669085,0
+Kalimantan Tengah,H. Asan,2017,2590,163088,1217800,571857,0
+Kalimantan Tengah,H. Asan,2018,5688,386989,3097945,1574939,0
+Kalimantan Tengah,H. Asan,2019,4158,233109,1307925,1141049,0
+Kalimantan Tengah,H. Asan,2020,1983,94901,472240,893009,0
+Kalimantan Tengah,H. Asan,2021,1234,60373,272525,468305,0
+Kalimantan Tengah,H. Asan,2022,1942,115789,687270,998676,0
+Kalimantan Tengah,H. Asan,2023,991,68029,490735,539872,0
+Kalimantan Tengah,Haji Muhammad Sidik,2023,3693,41443,219797,1,1
+Kalimantan Tengah,Iskandar,2015,6119,445122,3644964,1228360,0
+Kalimantan Tengah,Iskandar,2016,6420,451764,3748778,1264875,0
+Kalimantan Tengah,Iskandar,2017,7868,603214,4807211,940771,0
+Kalimantan Tengah,Iskandar,2018,7487,651349,5340701,1376085,89247
+Kalimantan Tengah,Iskandar,2019,7708,561435,3838926,1294197,7266
+Kalimantan Tengah,Iskandar,2020,3393,221657,1355427,845211,0
+Kalimantan Tengah,Iskandar,2021,3361,186355,980134,606414,0
+Kalimantan Tengah,Iskandar,2022,4687,345249,2451802,783022,0
+Kalimantan Tengah,Iskandar,2023,4307,359251,2840553,687810,0
+Kalimantan Tengah,Kuala Kurun,2015,128,276,906,0,0
+Kalimantan Tengah,Kuala Kurun,2016,6,22,0,0,0
+Kalimantan Tengah,Kuala Kurun,2017,86,90,443,0,0
+Kalimantan Tengah,Kuala Kurun,2018,10,16,0,0,0
+Kalimantan Tengah,Kuala Kurun,2019,6,37,0,0,0
+Kalimantan Tengah,Kuala Kurun,2020,0,0,0,0,0
+Kalimantan Tengah,Kuala Kurun,2021,100,161,762,0,0
+Kalimantan Tengah,Kuala Kurun,2022,86,383,2146,0,0
+Kalimantan Tengah,Kuala Kurun,2023,122,885,4660,305,0
+Kalimantan Tengah,Kuala Pembuang,2015,488,2098,10770,745,0
+Kalimantan Tengah,Kuala Pembuang,2016,424,2432,14015,884,0
+Kalimantan Tengah,Kuala Pembuang,2017,188,896,6045,427,0
+Kalimantan Tengah,Kuala Pembuang,2018,213,1262,7990,77,0
+Kalimantan Tengah,Kuala Pembuang,2019,142,852,5123,29,0
+Kalimantan Tengah,Kuala Pembuang,2020,238,675,4837,88,0
+Kalimantan Tengah,Kuala Pembuang,2021,282,640,4423,37,0
+Kalimantan Tengah,Kuala Pembuang,2022,258,1231,8423,2,0
+Kalimantan Tengah,Kuala Pembuang,2023,320,2717,19405,1,0
+Kalimantan Tengah,Sanggu,2015,60,30,95,0,0
+Kalimantan Tengah,Sanggu,2016,0,0,0,0,0
+Kalimantan Tengah,Sanggu,2017,0,0,0,0,0
+Kalimantan Tengah,Sanggu,2018,120,402,1779,0,0
+Kalimantan Tengah,Sanggu,2019,70,168,854,0,0
+Kalimantan Tengah,Sanggu,2020,68,87,343,0,0
+Kalimantan Tengah,Sanggu,2021,0,0,0,0,0
+Kalimantan Tengah,Sanggu,2022,2,8,0,0,0
+Kalimantan Tengah,Sanggu,2023,42,158,538,0,0
+Kalimantan Tengah,Tjilik Riwut,2015,16933,665413,4881341,3845162,15731
+Kalimantan Tengah,Tjilik Riwut,2016,23467,727938,4841471,3961592,7291
+Kalimantan Tengah,Tjilik Riwut,2017,23467,526154,3674563,2903353,4941
+Kalimantan Tengah,Tjilik Riwut,2018,19891,1034404,6911792,5718803,36373
+Kalimantan Tengah,Tjilik Riwut,2019,9820,610028,1121672,2625498,17654
+Kalimantan Tengah,Tjilik Riwut,2020,17321,389368,1628555,6563175,25230
+Kalimantan Tengah,Tjilik Riwut,2021,6319,394690,1886457,11315093,0
+Kalimantan Tengah,Tjilik Riwut,2022,6538,562230,3796807,12765182,0
+Kalimantan Tengah,Tjilik Riwut,2023,7921,694948,4993798,11047310,1131
+Kalimantan Tengah,Tumbang Samba,2015,8,0,0,0,0
+Kalimantan Tengah,Tumbang Samba,2016,0,0,0,0,0
+Kalimantan Tengah,Tumbang Samba,2017,0,0,0,0,0
+Kalimantan Tengah,Tumbang Samba,2018,0,0,0,0,0
+Kalimantan Tengah,Tumbang Samba,2019,0,0,0,0,0
+Kalimantan Tengah,Tumbang Samba,2020,0,0,0,0,0
+Kalimantan Tengah,Tumbang Samba,2021,0,0,0,0,0
+Kalimantan Tengah,Tumbang Samba,2022,0,0,0,0,0
+Kalimantan Tengah,Tumbang Samba,2023,78,300,1605,0,0
+Kalimantan Timur,Aji Pangeran Tumenggung Pranoto,2015,5444,95838,534768,213196,0
+Kalimantan Timur,Aji Pangeran Tumenggung Pranoto,2016,3740,77177,449846,161104,0
+Kalimantan Timur,Aji Pangeran Tumenggung Pranoto,2017,2520,48387,337929,117413,0
+Kalimantan Timur,Aji Pangeran Tumenggung Pranoto,2018,3170,100858,639498,63011,0
+Kalimantan Timur,Aji Pangeran Tumenggung Pranoto,2019,11020,1107091,6312886,205628,0
+Kalimantan Timur,Aji Pangeran Tumenggung Pranoto,2020,7284,347849,1609358,606839,0
+Kalimantan Timur,Aji Pangeran Tumenggung Pranoto,2021,5445,490737,3203730,3084262,0
+Kalimantan Timur,Aji Pangeran Tumenggung Pranoto,2022,6892,719609,5589465,3361035,0
+Kalimantan Timur,Aji Pangeran Tumenggung Pranoto,2023,7104,741265,5594908,3557499,25
+Kalimantan Timur,Bontang,2023,103,18618,196371,8933,2696
+Kalimantan Timur,Datah Dawai,2015,1022,8156,62362,5275,0
+Kalimantan Timur,Datah Dawai,2016,358,3088,31320,2154,0
+Kalimantan Timur,Datah Dawai,2017,519,3008,34310,280,0
+Kalimantan Timur,Datah Dawai,2018,732,5036,8018,767,0
+Kalimantan Timur,Datah Dawai,2019,370,3226,31119,944,0
+Kalimantan Timur,Datah Dawai,2020,560,2588,32120,5614,0
+Kalimantan Timur,Datah Dawai,2021,520,3440,41734,6014,0
+Kalimantan Timur,Datah Dawai,2022,418,3652,41504,3799,0
+Kalimantan Timur,Datah Dawai,2023,324,3087,29846,2667,0
+Kalimantan Timur,Kalimarau,2015,5395,339412,2703528,1824376,0
+Kalimantan Timur,Kalimarau,2016,5597,368511,2859272,1623726,0
+Kalimantan Timur,Kalimarau,2017,6105,444752,3616255,2080865,0
+Kalimantan Timur,Kalimarau,2018,7064,521152,4144024,2742025,0
+Kalimantan Timur,Kalimarau,2019,6821,441489,2524431,2017709,0
+Kalimantan Timur,Kalimarau,2020,3179,208888,1009474,1197932,0
+Kalimantan Timur,Kalimarau,2021,2425,219166,896970,1263119,0
+Kalimantan Timur,Kalimarau,2022,4512,269491,1657856,1080245,0
+Kalimantan Timur,Kalimarau,2023,6069,333454,2069284,974224,2
+Kalimantan Timur,Maratua,2015,0,0,0,0,0
+Kalimantan Timur,Maratua,2016,0,0,0,0,0
+Kalimantan Timur,Maratua,2017,0,0,0,0,0
+Kalimantan Timur,Maratua,2018,0,0,0,0,0
+Kalimantan Timur,Maratua,2019,238,2249,32497,0,0
+Kalimantan Timur,Maratua,2020,280,859,9451,1715,0
+Kalimantan Timur,Maratua,2021,506,2614,20969,261,1
+Kalimantan Timur,Maratua,2022,390,3006,22093,111,0
+Kalimantan Timur,Maratua,2023,449,4146,31644,2,1
+Kalimantan Timur,Melak,2015,1668,33230,188165,11252,0
+Kalimantan Timur,Melak,2016,1384,30729,180414,17746,0
+Kalimantan Timur,Melak,2017,916,23493,146207,4505,0
+Kalimantan Timur,Melak,2018,1706,44659,270158,4256,0
+Kalimantan Timur,Melak,2019,1972,58543,318607,130,0
+Kalimantan Timur,Melak,2020,797,13755,63747,16680,0
+Kalimantan Timur,Melak,2021,346,2905,21607,3063,0
+Kalimantan Timur,Melak,2022,347,3571,30460,3189,0
+Kalimantan Timur,Melak,2023,786,8978,51938,155281,0
+Kalimantan Timur,Muara Wahau,2023,102,1029,7119,1,0
+Kalimantan Timur,Sultan Aji Muhammad Sulaiman,2015,66832,6544225,56051383,51050374,0
+Kalimantan Timur,Sultan Aji Muhammad Sulaiman,2016,69138,6529148,58531001,51175441,0
+Kalimantan Timur,Sultan Aji Muhammad Sulaiman,2017,69138,6419469,57630409,51430719,0
+Kalimantan Timur,Sultan Aji Muhammad Sulaiman,2018,64958,6662562,59022741,58176926,0
+Kalimantan Timur,Sultan Aji Muhammad Sulaiman,2019,67002,4750530,27391764,41643904,0
+Kalimantan Timur,Sultan Aji Muhammad Sulaiman,2020,55650,2329462,11928957,43728910,0
+Kalimantan Timur,Sultan Aji Muhammad Sulaiman,2021,28123,2271267,14896663,47837180,0
+Kalimantan Timur,Sultan Aji Muhammad Sulaiman,2022,37089,3506152,27484952,41882632,0
+Kalimantan Timur,Sultan Aji Muhammad Sulaiman,2023,47276,5024688,36634828,44999444,0
+Kalimantan Timur,Tanjung Bara,2015,0,0,0,0,0
+Kalimantan Timur,Tanjung Bara,2016,0,0,0,0,0
+Kalimantan Timur,Tanjung Bara,2017,0,0,0,0,0
+Kalimantan Timur,Tanjung Bara,2018,2253,26962,193296,28499,0
+Kalimantan Timur,Tanjung Bara,2019,2065,24982,154098,26768,0
+Kalimantan Timur,Tanjung Bara,2020,558,4629,30342,5865,0
+Kalimantan Timur,Tanjung Bara,2021,476,1549,16737,1041,0
+Kalimantan Timur,Tanjung Bara,2022,1514,11351,98887,5568,0
+Kalimantan Timur,Tanjung Bara,2023,1791,18685,162004,5720,0
+Kalimantan Timur,Temindung,2015,5444,0,0,0,0
+Kalimantan Timur,Temindung,2016,3740,0,0,0,0
+Kalimantan Timur,Temindung,2017,2142,0,0,0,0
+Kalimantan Timur,Temindung,2023,114,0,0,0,0
+Kalimantan Utara,Binuang,2023,966,1849,25339,5055,1
+Kalimantan Utara,Datah Dian,2023,188,1422,14485,2842,70
+Kalimantan Utara,Juwata,2015,12168,973507,11621508,6888095,531
+Kalimantan Utara,Juwata,2016,11946,992191,11406498,6191393,54
+Kalimantan Utara,Juwata,2017,12628,1017394,12235580,6156601,0
+Kalimantan Utara,Juwata,2018,11966,1014084,12382071,7155353,0
+Kalimantan Utara,Juwata,2019,7989,779933,3050292,4768587,56
+Kalimantan Utara,Juwata,2020,6044,401915,1270273,5791339,0
+Kalimantan Utara,Juwata,2021,4308,365395,1685580,9141927,0
+Kalimantan Utara,Juwata,2022,5307,449766,3345884,9390782,0
+Kalimantan Utara,Juwata,2023,7011,503136,4070395,6672188,0
+Kalimantan Utara,Kol. Robert Atty Bessing,2015,2031,17139,144006,26333,0
+Kalimantan Utara,Kol. Robert Atty Bessing,2016,0,0,0,0,0
+Kalimantan Utara,Kol. Robert Atty Bessing,2017,0,0,0,0,0
+Kalimantan Utara,Kol. Robert Atty Bessing,2018,4466,69504,359093,32392,0
+Kalimantan Utara,Kol. Robert Atty Bessing,2019,4045,83520,208561,30615,0
+Kalimantan Utara,Kol. Robert Atty Bessing,2020,2481,28138,161905,62035,0
+Kalimantan Utara,Kol. Robert Atty Bessing,2021,2931,14959,201944,616452,0
+Kalimantan Utara,Kol. Robert Atty Bessing,2022,3202,33768,216157,129793,0
+Kalimantan Utara,Kol. Robert Atty Bessing,2023,4399,39988,260560,93021,3528
+Kalimantan Utara,Long Apung,2015,0,0,0,0,0
+Kalimantan Utara,Long Apung,2016,0,0,0,0,0
+Kalimantan Utara,Long Apung,2017,0,0,0,0,0
+Kalimantan Utara,Long Apung,2018,1386,11159,128987,51612,0
+Kalimantan Utara,Long Apung,2019,1034,9131,97511,42569,0
+Kalimantan Utara,Long Apung,2020,1046,8291,101947,44649,0
+Kalimantan Utara,Long Apung,2021,1142,8456,118509,71869,0
+Kalimantan Utara,Long Apung,2022,1082,9042,116819,66510,0
+Kalimantan Utara,Long Apung,2023,1700,10888,100793,175279,109833
+Kalimantan Utara,Nunukan,2015,1267,24826,145389,59754,15
+Kalimantan Utara,Nunukan,2016,3057,45900,276438,267935,9
+Kalimantan Utara,Nunukan,2017,2091,25455,192773,290767,24
+Kalimantan Utara,Nunukan,2018,1511,21538,172298,22983,316
+Kalimantan Utara,Nunukan,2019,2305,40982,175972,21379,1239
+Kalimantan Utara,Nunukan,2020,1262,11767,116706,78144,224
+Kalimantan Utara,Nunukan,2021,1630,7354,131580,36966,112
+Kalimantan Utara,Nunukan,2022,1026,6139,89149,44087,0
+Kalimantan Utara,Nunukan,2023,1427,9170,85983,17538,2
+Kalimantan Utara,Tanjung Harapan,2015,0,0,0,0,0
+Kalimantan Utara,Tanjung Harapan,2016,1698,22020,138582,76963,3436
+Kalimantan Utara,Tanjung Harapan,2017,1542,21471,90315,45751,1682
+Kalimantan Utara,Tanjung Harapan,2018,2320,57056,65155,0,0
+Kalimantan Utara,Tanjung Harapan,2019,1940,53154,223031,66660,0
+Kalimantan Utara,Tanjung Harapan,2020,1214,27753,138715,33905,0
+Kalimantan Utara,Tanjung Harapan,2021,1148,7150,63330,13961,0
+Kalimantan Utara,Tanjung Harapan,2022,1166,36313,217925,9225,0
+Kalimantan Utara,Tanjung Harapan,2023,858,19828,117230,13070,0
+Kalimantan Utara,Yuvai Semaring,2015,2504,15294,163026,134978,0
+Kalimantan Utara,Yuvai Semaring,2016,2788,13913,143514,554307,0
+Kalimantan Utara,Yuvai Semaring,2017,2406,14725,159017,876148,0
+Kalimantan Utara,Yuvai Semaring,2018,2950,15050,230070,991722,0
+Kalimantan Utara,Yuvai Semaring,2019,2816,15273,171888,1185701,0
+Kalimantan Utara,Yuvai Semaring,2020,4080,11650,254298,2863720,0
+Kalimantan Utara,Yuvai Semaring,2021,6816,12189,172548,4167766,0
+Kalimantan Utara,Yuvai Semaring,2022,5392,15210,178680,3360042,0
+Kalimantan Utara,Yuvai Semaring,2023,2560,10928,121989,1546908,4350
+Kepulauan Bangka Belitung,Depati Amir,2015,13985,1636319,0,6671234,62304
+Kepulauan Bangka Belitung,Depati Amir,2016,16196,1909084,13533061,7325903,226884
+Kepulauan Bangka Belitung,Depati Amir,2017,16196,1990997,15691817,9146634,81870
+Kepulauan Bangka Belitung,Depati Amir,2018,23056,2114094,15938088,10904928,77164
+Kepulauan Bangka Belitung,Depati Amir,2019,21345,1587001,8768637,8511085,13603
+Kepulauan Bangka Belitung,Depati Amir,2020,17471,634372,3285706,5934884,2039
+Kepulauan Bangka Belitung,Depati Amir,2021,8656,629131,1962024,9415463,5766
+Kepulauan Bangka Belitung,Depati Amir,2022,10250,1168104,8971346,10526894,1099
+Kepulauan Bangka Belitung,Depati Amir,2023,10212,1275870,9678813,9191203,3154
+Kepulauan Bangka Belitung,H. AS. Hanandjoeddin,2015,0,547024,3415857,1679843,2307
+Kepulauan Bangka Belitung,H. AS. Hanandjoeddin,2016,0,390039,3910147,2019003,5837
+Kepulauan Bangka Belitung,H. AS. Hanandjoeddin,2017,5012,390039,2614395,1270696,0
+Kepulauan Bangka Belitung,H. AS. Hanandjoeddin,2018,3618,1125641,7805583,3550364,0
+Kepulauan Bangka Belitung,H. AS. Hanandjoeddin,2019,10184,841996,4820261,2970729,0
+Kepulauan Bangka Belitung,H. AS. Hanandjoeddin,2020,9012,301080,1678658,4698617,0
+Kepulauan Bangka Belitung,H. AS. Hanandjoeddin,2021,4325,294172,2148329,5403373,0
+Kepulauan Bangka Belitung,H. AS. Hanandjoeddin,2022,5586,584942,4210225,5252666,0
+Kepulauan Bangka Belitung,H. AS. Hanandjoeddin,2023,5132,642888,4565887,5162697,0
+Kepulauan Riau,Dabo,2015,1164,8075,64221,5687,0
+Kepulauan Riau,Dabo,2016,230,3352,25453,11529,0
+Kepulauan Riau,Dabo,2017,362,3125,26280,347,0
+Kepulauan Riau,Dabo,2018,1533,11882,96560,96,0
+Kepulauan Riau,Dabo,2019,1373,14306,86630,40,0
+Kepulauan Riau,Dabo,2020,1132,10780,50426,0,0
+Kepulauan Riau,Dabo,2021,1096,7585,57569,0,0
+Kepulauan Riau,Dabo,2022,912,8019,65301,0,0
+Kepulauan Riau,Dabo,2023,843,8983,72590,0,0
+Kepulauan Riau,Hang Nadim,2015,29583,4781547,37982470,35265615,0
+Kepulauan Riau,Hang Nadim,2016,35187,5769294,46914613,40360262,0
+Kepulauan Riau,Hang Nadim,2017,38343,5626259,46613045,45954381,0
+Kepulauan Riau,Hang Nadim,2018,45784,5152572,44093010,56882992,0
+Kepulauan Riau,Hang Nadim,2019,42684,4149949,22491225,44304290,0
+Kepulauan Riau,Hang Nadim,2020,40673,2231298,13227994,29541932,0
+Kepulauan Riau,Hang Nadim,2021,2127,2059393,15549527,30250869,0
+Kepulauan Riau,Hang Nadim,2022,2326,3460988,29350402,30020805,9961
+Kepulauan Riau,Hang Nadim,2023,34782,3868096,32272270,29992353,28937
+Kepulauan Riau,Letung,2015,0,0,0,0,0
+Kepulauan Riau,Letung,2016,0,0,0,0,0
+Kepulauan Riau,Letung,2017,0,0,0,0,0
+Kepulauan Riau,Letung,2018,464,11594,76002,0,0
+Kepulauan Riau,Letung,2019,1076,44350,121870,0,0
+Kepulauan Riau,Letung,2020,640,29784,85738,0,0
+Kepulauan Riau,Letung,2021,624,27336,72864,0,0
+Kepulauan Riau,Letung,2022,932,31696,112846,0,0
+Kepulauan Riau,Letung,2023,1104,37964,135304,0,0
+Kepulauan Riau,Matak,2015,0,0,0,0,0
+Kepulauan Riau,Matak,2016,0,0,0,0,0
+Kepulauan Riau,Matak,2017,0,0,0,0,0
+Kepulauan Riau,Matak,2018,434,10884,0,0,0
+Kepulauan Riau,Matak,2019,576,15162,87253,0,0
+Kepulauan Riau,Matak,2020,4526,65169,21057,0,0
+Kepulauan Riau,Matak,2021,3512,46631,0,0,0
+Kepulauan Riau,Matak,2022,5098,65119,0,0,0
+Kepulauan Riau,Matak,2023,812,36006,3457984,0,0
+Kepulauan Riau,Raja Haji Abdullah,2015,0,0,0,0,0
+Kepulauan Riau,Raja Haji Abdullah,2016,58,534,4214,0,0
+Kepulauan Riau,Raja Haji Abdullah,2017,76,460,3511,0,0
+Kepulauan Riau,Raja Haji Abdullah,2018,330,3397,27513,0,0
+Kepulauan Riau,Raja Haji Abdullah,2019,484,4099,30026,0,0
+Kepulauan Riau,Raja Haji Abdullah,2020,336,2140,11585,0,0
+Kepulauan Riau,Raja Haji Abdullah,2021,334,3138,20317,0,0
+Kepulauan Riau,Raja Haji Abdullah,2022,352,3483,28925,0,0
+Kepulauan Riau,Raja Haji Abdullah,2023,843,2350,20743,0,0
+Kepulauan Riau,Raja Haji Fisabilillah,2015,2542,258936,0,2400725,0
+Kepulauan Riau,Raja Haji Fisabilillah,2016,2738,271676,2054033,2732438,7880
+Kepulauan Riau,Raja Haji Fisabilillah,2017,2738,340237,2514396,2803490,0
+Kepulauan Riau,Raja Haji Fisabilillah,2018,4353,376906,2660819,3150296,21
+Kepulauan Riau,Raja Haji Fisabilillah,2019,5362,305498,1423944,2942133,37745
+Kepulauan Riau,Raja Haji Fisabilillah,2020,4656,115717,503936,2986007,0
+Kepulauan Riau,Raja Haji Fisabilillah,2021,2913,128352,917298,5055546,0
+Kepulauan Riau,Raja Haji Fisabilillah,2022,3918,206822,1587524,4720435,0
+Kepulauan Riau,Raja Haji Fisabilillah,2023,3386,230672,1741555,6162330,792
+Kepulauan Riau,Ranai,2015,0,0,0,0,0
+Kepulauan Riau,Ranai,2016,0,0,0,0,0
+Kepulauan Riau,Ranai,2017,638,44498,229496,502654,0
+Kepulauan Riau,Ranai,2018,1246,71553,696304,403974,0
+Kepulauan Riau,Ranai,2019,960,68006,460477,458127,0
+Kepulauan Riau,Ranai,2020,662,38962,271321,149021,0
+Kepulauan Riau,Ranai,2021,660,36507,163965,0,0
+Kepulauan Riau,Ranai,2022,784,49071,370637,303904,0
+Kepulauan Riau,Ranai,2023,838,50149,384656,308717,0
+Kepulauan Riau,Tambelan,2015,38343,0,0,0,0
+Kepulauan Riau,Tambelan,2016,45784,0,0,0,0
+Kepulauan Riau,Tambelan,2017,42684,0,0,0,0
+Kepulauan Riau,Tambelan,2018,40673,0,0,0,0
+Kepulauan Riau,Tambelan,2019,34782,0,0,0,0
+Kepulauan Riau,Tambelan,2020,23831,0,0,0,0
+Kepulauan Riau,Tambelan,2021,20082,0,0,0,0
+Kepulauan Riau,Tambelan,2022,26534,0,0,0,0
+Kepulauan Riau,Tambelan,2023,208,2063,16603,0,0
+Lampung,Gatot Subroto,2023,744,82,0,0,0
+Lampung,Muhammad Taufiq Kiemas,2023,412,1074,6468,0,0
+Lampung,Radin Inten II,2015,0,1882679,8859067,4437830,0
+Lampung,Radin Inten II,2016,0,2463703,11666616,4888031,0
+Lampung,Radin Inten II,2017,18161,2463703,14160740,5580101,0
+Lampung,Radin Inten II,2018,21749,2643225,15968674,5922597,0
+Lampung,Radin Inten II,2019,20635,1839328,9237646,3562634,0
+Lampung,Radin Inten II,2020,15798,550894,1789067,1545912,0
+Lampung,Radin Inten II,2021,4594,425372,2397861,989742,0
+Lampung,Radin Inten II,2022,5647,687624,4856757,1101047,0
+Lampung,Radin Inten II,2023,6809,918644,6765090,1116741,0
+Maluku,Amahai,2015,0,0,0,0,0
+Maluku,Amahai,2016,0,0,0,0,0
+Maluku,Amahai,2017,80,474,32754,0,0
+Maluku,Amahai,2018,112,442,6374,0,0
+Maluku,Amahai,2019,120,511,3623,0,0
+Maluku,Amahai,2020,99,654,6088,0,0
+Maluku,Amahai,2021,232,1308,9667,0,0
+Maluku,Amahai,2022,214,1904,21766,0,0
+Maluku,Amahai,2023,204,1983,12755,0,0
+Maluku,Bandaneira,2015,216,3063,21156,0,0
+Maluku,Bandaneira,2016,112,1097,8614,0,0
+Maluku,Bandaneira,2017,88,733,1671,0,0
+Maluku,Bandaneira,2018,286,1881,14568,1271392,217912
+Maluku,Bandaneira,2019,357,2447,19062,0,0
+Maluku,Bandaneira,2020,196,1734,15591,7,0
+Maluku,Bandaneira,2021,462,3220,21045,0,0
+Maluku,Bandaneira,2022,452,4361,30888,346,4
+Maluku,Bandaneira,2023,337,3832,27983,60,0
+Maluku,Dobo,2015,674,24245,191160,202707,0
+Maluku,Dobo,2016,600,23333,155325,143199,0
+Maluku,Dobo,2017,754,38317,292533,66379,0
+Maluku,Dobo,2018,728,43028,334333,114953,0
+Maluku,Dobo,2019,716,41115,124328,107903,0
+Maluku,Dobo,2020,374,19393,46173,70417,0
+Maluku,Dobo,2021,475,23583,66266,244550,0
+Maluku,Dobo,2022,563,23327,102130,366023,0
+Maluku,Dobo,2023,560,21666,85252,290315,2
+Maluku,John Becker,2015,128,1373,10769,0,0
+Maluku,John Becker,2016,398,3785,31127,83,0
+Maluku,John Becker,2017,394,2846,21963,623,0
+Maluku,John Becker,2018,612,4414,39049,220,0
+Maluku,John Becker,2019,330,2851,20098,99,0
+Maluku,John Becker,2020,277,2603,21302,899,0
+Maluku,John Becker,2021,456,4770,31514,22,0
+Maluku,John Becker,2022,510,6524,42290,191,0
+Maluku,John Becker,2023,528,6677,46184,0,0
+Maluku,Jos Orno Imsula,2015,0,0,0,0,0
+Maluku,Jos Orno Imsula,2016,0,0,0,0,0
+Maluku,Jos Orno Imsula,2017,564,17326,132763,0,0
+Maluku,Jos Orno Imsula,2018,650,22584,159373,0,0
+Maluku,Jos Orno Imsula,2019,770,21688,181621,0,0
+Maluku,Jos Orno Imsula,2020,476,10267,106690,0,0
+Maluku,Jos Orno Imsula,2021,502,11813,92650,272,0
+Maluku,Jos Orno Imsula,2022,629,15556,118690,1485,40
+Maluku,Jos Orno Imsula,2023,664,17483,135304,0,0
+Maluku,Karel Sadsuitubun,2015,3430,114648,928955,202017,41190
+Maluku,Karel Sadsuitubun,2016,3325,124687,1016445,292233,94642
+Maluku,Karel Sadsuitubun,2017,2568,99411,802148,257785,60080
+Maluku,Karel Sadsuitubun,2018,3438,139795,1144202,470194,101844
+Maluku,Karel Sadsuitubun,2019,2575,89909,325094,275227,134359
+Maluku,Karel Sadsuitubun,2020,1419,43053,97302,110311,54890
+Maluku,Karel Sadsuitubun,2021,1926,66209,243425,226404,77741
+Maluku,Karel Sadsuitubun,2022,2009,97458,556513,244483,32617
+Maluku,Karel Sadsuitubun,2023,1450,83810,496659,203083,1
+Maluku,Kufar,2015,42,395,2320,0,0
+Maluku,Kufar,2016,162,2857,18314,0,0
+Maluku,Kufar,2017,406,9687,58960,0,0
+Maluku,Kufar,2018,328,13164,73849,0,0
+Maluku,Kufar,2019,384,14653,95026,0,0
+Maluku,Kufar,2020,186,5772,39557,0,0
+Maluku,Kufar,2021,74,1468,9296,0,0
+Maluku,Kufar,2022,140,4329,25162,5926,0
+Maluku,Kufar,2023,211,6847,48249,200,0
+Maluku,Larat,2015,124,1057,6337,570,0
+Maluku,Larat,2016,86,460,1877,503,0
+Maluku,Larat,2017,82,280,1775,0,0
+Maluku,Larat,2018,74,299,1702,0,0
+Maluku,Larat,2019,232,1930,13834,70,0
+Maluku,Larat,2020,174,1440,11452,10,0
+Maluku,Larat,2021,226,2377,18391,53,0
+Maluku,Larat,2022,208,1112,19269,7,3
+Maluku,Larat,2023,208,598,17896,435,0
+Maluku,Namlea/Namniwel,2015,0,0,0,0,0
+Maluku,Namlea/Namniwel,2016,0,0,0,0,0
+Maluku,Namlea/Namniwel,2017,0,0,0,0,0
+Maluku,Namlea/Namniwel,2018,471,38437,196330,2888,333
+Maluku,Namlea/Namniwel,2019,725,2767,11092,1567,2766
+Maluku,Namlea/Namniwel,2020,562,35740,37629,13520,1433
+Maluku,Namlea/Namniwel,2021,452,20430,35865,23232,0
+Maluku,Namlea/Namniwel,2022,644,29511,93253,7741,0
+Maluku,Namlea/Namniwel,2023,490,19890,73064,4483,6
+Maluku,Namrole,2015,44,995,6700,0,0
+Maluku,Namrole,2016,0,0,0,0,0
+Maluku,Namrole,2017,0,0,0,0,0
+Maluku,Namrole,2018,700,24749,83379,0,0
+Maluku,Namrole,2019,710,22841,83406,200,0
+Maluku,Namrole,2020,298,10186,29892,8225,0
+Maluku,Namrole,2021,134,3013,12898,0,0
+Maluku,Namrole,2022,218,6798,28434,0,0
+Maluku,Namrole,2023,294,10032,43958,100,0
+Maluku,Olilit/Mathilda Batlayeri,2015,992,41958,375750,58474,0
+Maluku,Olilit/Mathilda Batlayeri,2016,1944,76520,623283,30584,0
+Maluku,Olilit/Mathilda Batlayeri,2017,1168,44052,298568,16281,0
+Maluku,Olilit/Mathilda Batlayeri,2018,1932,90511,797688,204104,0
+Maluku,Olilit/Mathilda Batlayeri,2019,1514,64969,352174,138203,0
+Maluku,Olilit/Mathilda Batlayeri,2020,698,26050,145894,60281,0
+Maluku,Olilit/Mathilda Batlayeri,2021,868,35244,122735,151524,0
+Maluku,Olilit/Mathilda Batlayeri,2022,944,38369,197985,245781,0
+Maluku,Olilit/Mathilda Batlayeri,2023,920,35268,180040,204560,0
+Maluku,Pattimura,2015,16732,1211493,11455914,6023965,0
+Maluku,Pattimura,2016,17549,1232082,11989508,5790226,0
+Maluku,Pattimura,2017,17549,1235944,11590827,6903991,0
+Maluku,Pattimura,2018,19835,1402261,13580449,7971721,0
+Maluku,Pattimura,2019,20012,1103802,6800325,5593745,0
+Maluku,Pattimura,2020,15423,582194,3649726,5637577,0
+Maluku,Pattimura,2021,12140,697332,5185645,7247102,0
+Maluku,Pattimura,2022,12865,938616,8137339,7649991,0
+Maluku,Pattimura,2023,9422,757203,6082968,6768357,0
+Maluku,Wahai,2015,138,1308,2625,0,0
+Maluku,Wahai,2016,70,549,3580,0,0
+Maluku,Wahai,2017,96,772,5844,0,0
+Maluku,Wahai,2018,180,1252,8783,0,0
+Maluku,Wahai,2019,110,1019,6572,0,0
+Maluku,Wahai,2020,100,873,5965,0,0
+Maluku,Wahai,2021,116,831,5638,0,0
+Maluku,Wahai,2022,104,1292,8612,0,0
+Maluku,Wahai,2023,104,1493,9404,0,0
+Maluku Utara,Buli,2015,240,8205,47899,0,0
+Maluku Utara,Buli,2016,424,17574,86932,0,0
+Maluku Utara,Buli,2017,0,0,0,0,0
+Maluku Utara,Buli,2018,736,36747,185516,0,5072
+Maluku Utara,Buli,2019,728,35331,75498,0,30897
+Maluku Utara,Buli,2020,240,9955,16171,0,8786
+Maluku Utara,Buli,2021,6,118,0,0,0
+Maluku Utara,Buli,2022,10,222,0,0,0
+Maluku Utara,Buli,2023,10,249,698,0,0
+Maluku Utara,Emalamo,2015,100,1624,8721,0,0
+Maluku Utara,Emalamo,2016,300,4612,25895,0,0
+Maluku Utara,Emalamo,2017,382,4199,26137,0,0
+Maluku Utara,Emalamo,2018,314,3699,20329,0,0
+Maluku Utara,Emalamo,2019,626,10649,42395,0,0
+Maluku Utara,Emalamo,2020,142,3055,8283,0,0
+Maluku Utara,Emalamo,2021,72,1189,2928,0,0
+Maluku Utara,Emalamo,2022,452,9201,16066,0,0
+Maluku Utara,Emalamo,2023,487,10740,63717,0,0
+Maluku Utara,Falabisahaya,2023,22,1038,8398,138,13
+Maluku Utara,Gamar Malamo,2015,306,9234,76560,0,0
+Maluku Utara,Gamar Malamo,2016,346,15373,110237,0,0
+Maluku Utara,Gamar Malamo,2017,354,11758,90907,0,0
+Maluku Utara,Gamar Malamo,2018,366,13196,117887,0,0
+Maluku Utara,Gamar Malamo,2019,232,9395,27895,0,0
+Maluku Utara,Gamar Malamo,2020,0,0,0,0,0
+Maluku Utara,Gamar Malamo,2021,76,281,10503,0,0
+Maluku Utara,Gamar Malamo,2022,94,409,4976,13,288
+Maluku Utara,Gamar Malamo,2023,104,764,4722,0,0
+Maluku Utara,Gebe,2015,0,0,0,0,0
+Maluku Utara,Gebe,2016,0,0,0,0,0
+Maluku Utara,Gebe,2017,0,0,0,0,0
+Maluku Utara,Gebe,2018,0,0,0,0,0
+Maluku Utara,Gebe,2019,556,4841,363644,1905,0
+Maluku Utara,Gebe,2020,580,2158,275601,2230,0
+Maluku Utara,Gebe,2021,732,5862,388757,2121,0
+Maluku Utara,Gebe,2022,713,7025,61784,2238,0
+Maluku Utara,Gebe,2023,514,5368,46810,1319,0
+Maluku Utara,Kuabang,2015,612,32627,236946,17537,0
+Maluku Utara,Kuabang,2016,680,37246,274001,23840,0
+Maluku Utara,Kuabang,2017,738,36932,270274,22604,0
+Maluku Utara,Kuabang,2018,724,26679,194311,19900,0
+Maluku Utara,Kuabang,2019,490,16053,54155,19597,0
+Maluku Utara,Kuabang,2020,182,6292,27604,5669,0
+Maluku Utara,Kuabang,2021,326,9980,42792,64551,0
+Maluku Utara,Kuabang,2022,391,24308,105178,79951,0
+Maluku Utara,Kuabang,2023,436,19001,94103,324228,0
+Maluku Utara,Marimoi,2023,600,3299,24088,323,0
+Maluku Utara,Oesman Sadik,2015,612,13020,84626,0,0
+Maluku Utara,Oesman Sadik,2016,620,13621,82171,0,0
+Maluku Utara,Oesman Sadik,2017,648,34078,174235,0,0
+Maluku Utara,Oesman Sadik,2018,994,38706,215931,0,0
+Maluku Utara,Oesman Sadik,2019,702,42902,142329,1884,0
+Maluku Utara,Oesman Sadik,2020,351,15079,46761,0,0
+Maluku Utara,Oesman Sadik,2021,444,10025,76282,2190,0
+Maluku Utara,Oesman Sadik,2022,657,22335,190509,0,0
+Maluku Utara,Oesman Sadik,2023,1017,41746,348197,0,0
+Maluku Utara,Pitu,2015,0,0,0,0,0
+Maluku Utara,Pitu,2016,660,33607,137799,0,0
+Maluku Utara,Pitu,2017,822,50821,223342,0,0
+Maluku Utara,Pitu,2018,718,41107,218926,0,0
+Maluku Utara,Pitu,2019,1368,35054,70907,0,0
+Maluku Utara,Pitu,2020,254,11041,14818,0,0
+Maluku Utara,Pitu,2021,152,10020,21945,0,0
+Maluku Utara,Pitu,2022,355,13790,45131,0,0
+Maluku Utara,Pitu,2023,254,8026,33708,0,0
+Maluku Utara,Sultan Babullah,2015,4990,269496,2329198,1614754,0
+Maluku Utara,Sultan Babullah,2016,1549,104203,872988,331679,0
+Maluku Utara,Sultan Babullah,2017,11392,834832,5642055,3974908,0
+Maluku Utara,Sultan Babullah,2018,11546,870108,7368814,4067102,0
+Maluku Utara,Sultan Babullah,2019,9258,726185,4851830,3313110,0
+Maluku Utara,Sultan Babullah,2020,5090,356534,2970740,3355624,0
+Maluku Utara,Sultan Babullah,2021,5536,349697,2754315,3803470,0
+Maluku Utara,Sultan Babullah,2022,8708,621440,4208445,4886171,0
+Maluku Utara,Sultan Babullah,2023,9462,733959,5773209,4926174,3628
+Maluku Utara,Weda Bay,2023,1057,57385,666132,7315,0
+Nusa Tenggara Barat,Sultan M. Salahuddin,2015,2650,158019,1213043,94871,0
+Nusa Tenggara Barat,Sultan M. Salahuddin,2016,4299,245379,1741483,115365,0
+Nusa Tenggara Barat,Sultan M. Salahuddin,2017,5147,295732,2043074,114315,0
+Nusa Tenggara Barat,Sultan M. Salahuddin,2018,6066,378931,2815545,170300,0
+Nusa Tenggara Barat,Sultan M. Salahuddin,2019,5230,308230,1229784,113878,0
+Nusa Tenggara Barat,Sultan M. Salahuddin,2020,3214,171908,403564,75429,0
+Nusa Tenggara Barat,Sultan M. Salahuddin,2021,2456,129389,443249,73958,0
+Nusa Tenggara Barat,Sultan M. Salahuddin,2022,2442,143979,654158,79372,0
+Nusa Tenggara Barat,Sultan M. Salahuddin,2023,2579,142048,873707,96236,1
+Nusa Tenggara Barat,Sultan Muh. Kaharuddin,2015,2558,93290,651204,1432,0
+Nusa Tenggara Barat,Sultan Muh. Kaharuddin,2016,5163,111888,693305,3685,0
+Nusa Tenggara Barat,Sultan Muh. Kaharuddin,2017,2176,133117,588788,7691,0
+Nusa Tenggara Barat,Sultan Muh. Kaharuddin,2018,2437,150577,884804,19839,0
+Nusa Tenggara Barat,Sultan Muh. Kaharuddin,2019,1732,108757,341978,43509,0
+Nusa Tenggara Barat,Sultan Muh. Kaharuddin,2020,950,51163,102051,37032,0
+Nusa Tenggara Barat,Sultan Muh. Kaharuddin,2021,673,34168,109558,27250,0
+Nusa Tenggara Barat,Sultan Muh. Kaharuddin,2022,2335,60489,305602,42142,0
+Nusa Tenggara Barat,Sultan Muh. Kaharuddin,2023,1151,59679,359345,48592,0
+Nusa Tenggara Barat,Zainuddin Abdul Madjid,2015,23058,2253978,16414347,8715024,0
+Nusa Tenggara Barat,Zainuddin Abdul Madjid,2016,30837,3034679,22161112,11916438,0
+Nusa Tenggara Barat,Zainuddin Abdul Madjid,2017,30837,3146171,23409909,13905994,0
+Nusa Tenggara Barat,Zainuddin Abdul Madjid,2018,31511,3176865,23356522,17188370,3
+Nusa Tenggara Barat,Zainuddin Abdul Madjid,2019,33995,2525522,11923087,9377946,0
+Nusa Tenggara Barat,Zainuddin Abdul Madjid,2020,26096,1165597,4624764,7495934,0
+Nusa Tenggara Barat,Zainuddin Abdul Madjid,2021,12611,1007783,5590610,8028099,0
+Nusa Tenggara Barat,Zainuddin Abdul Madjid,2022,20071,1802527,12683909,9299079,0
+Nusa Tenggara Barat,Zainuddin Abdul Madjid,2023,22961,2133868,14670721,12754910,0
+Nusa Tenggara Timur,A.A. Bere Tallo,2015,874,27941,167051,943,0
+Nusa Tenggara Timur,A.A. Bere Tallo,2016,1460,73353,441173,50007,298
+Nusa Tenggara Timur,A.A. Bere Tallo,2017,1624,81468,545760,0,0
+Nusa Tenggara Timur,A.A. Bere Tallo,2018,2204,95038,569172,0,0
+Nusa Tenggara Timur,A.A. Bere Tallo,2019,848,43118,160194,2560,0
+Nusa Tenggara Timur,A.A. Bere Tallo,2020,898,39030,75402,23612,0
+Nusa Tenggara Timur,A.A. Bere Tallo,2021,401,15725,72723,23537,0
+Nusa Tenggara Timur,A.A. Bere Tallo,2022,688,30788,219086,11430,0
+Nusa Tenggara Timur,A.A. Bere Tallo,2023,686,32446,248504,13140,0
+Nusa Tenggara Timur,David Constantijn Saudale,2015,514,24146,141919,0,0
+Nusa Tenggara Timur,David Constantijn Saudale,2016,756,41694,208118,377,278
+Nusa Tenggara Timur,David Constantijn Saudale,2017,996,45062,219283,0,3211
+Nusa Tenggara Timur,David Constantijn Saudale,2018,1364,67326,265130,9562,0
+Nusa Tenggara Timur,David Constantijn Saudale,2019,1009,53563,154352,18775,0
+Nusa Tenggara Timur,David Constantijn Saudale,2020,598,28422,37700,15821,0
+Nusa Tenggara Timur,David Constantijn Saudale,2021,928,24575,49267,26414,0
+Nusa Tenggara Timur,David Constantijn Saudale,2022,589,19643,71841,26939,0
+Nusa Tenggara Timur,David Constantijn Saudale,2023,495,3349,26073,1598,0
+Nusa Tenggara Timur,El Tari,2015,20092,1504770,13223738,4885249,10748
+Nusa Tenggara Timur,El Tari,2016,24631,1863800,16608205,5279257,5622
+Nusa Tenggara Timur,El Tari,2017,24631,1927104,18270097,6088952,14775
+Nusa Tenggara Timur,El Tari,2018,26562,2035616,19132983,6953608,5515
+Nusa Tenggara Timur,El Tari,2019,30070,1745986,9600328,7977759,407
+Nusa Tenggara Timur,El Tari,2020,25664,972269,4185971,9318966,266
+Nusa Tenggara Timur,El Tari,2021,15515,960478,4945495,12071567,0
+Nusa Tenggara Timur,El Tari,2022,15615,1177174,8554524,13029856,0
+Nusa Tenggara Timur,El Tari,2023,16031,1297721,9073045,11355093,104
+Nusa Tenggara Timur,Frans Sales Leda,2015,590,16504,119539,37754,0
+Nusa Tenggara Timur,Frans Sales Leda,2016,480,23552,188013,67749,0
+Nusa Tenggara Timur,Frans Sales Leda,2017,72,2476,18403,9451,565
+Nusa Tenggara Timur,Frans Sales Leda,2018,3840,229435,1802474,410720,0
+Nusa Tenggara Timur,Frans Sales Leda,2019,744,25601,152593,87853,0
+Nusa Tenggara Timur,Frans Sales Leda,2020,426,10723,57105,62607,0
+Nusa Tenggara Timur,Frans Sales Leda,2021,616,22136,50060,52508,0
+Nusa Tenggara Timur,Frans Sales Leda,2022,350,13510,33315,15434,0
+Nusa Tenggara Timur,Frans Sales Leda,2023,298,0,25240,1586,1569
+Nusa Tenggara Timur,Fransiskus Xaverius Seda,2015,1498,82676,709966,324200,52134
+Nusa Tenggara Timur,Fransiskus Xaverius Seda,2016,1252,67856,424145,332761,0
+Nusa Tenggara Timur,Fransiskus Xaverius Seda,2017,302,17916,149509,11571,0
+Nusa Tenggara Timur,Fransiskus Xaverius Seda,2018,3840,229435,1802474,410720,0
+Nusa Tenggara Timur,Fransiskus Xaverius Seda,2019,4804,202887,1150274,199422,0
+Nusa Tenggara Timur,Fransiskus Xaverius Seda,2020,2518,113895,479772,316210,0
+Nusa Tenggara Timur,Fransiskus Xaverius Seda,2021,2414,98850,378261,681470,0
+Nusa Tenggara Timur,Fransiskus Xaverius Seda,2022,2128,117894,685688,595399,0
+Nusa Tenggara Timur,Fransiskus Xaverius Seda,2023,2148,117832,772423,419947,9
+Nusa Tenggara Timur,Gewayantana,2015,510,21424,130382,16019,1227
+Nusa Tenggara Timur,Gewayantana,2016,782,43137,281472,21664,0
+Nusa Tenggara Timur,Gewayantana,2017,246,15152,87795,14497,0
+Nusa Tenggara Timur,Gewayantana,2018,1852,101923,622654,87916,0
+Nusa Tenggara Timur,Gewayantana,2019,1544,75665,276382,126437,145
+Nusa Tenggara Timur,Gewayantana,2020,932,50988,124341,142089,0
+Nusa Tenggara Timur,Gewayantana,2021,632,33403,93481,156932,0
+Nusa Tenggara Timur,Gewayantana,2022,618,30562,107273,134710,0
+Nusa Tenggara Timur,Gewayantana,2023,656,33101,124964,141491,0
+Nusa Tenggara Timur,H. Hasan Aroeboesman,2015,5038,171424,1300883,320577,34646
+Nusa Tenggara Timur,H. Hasan Aroeboesman,2016,5255,189681,1269904,300743,62585
+Nusa Tenggara Timur,H. Hasan Aroeboesman,2017,5110,201670,1601843,135697,20444
+Nusa Tenggara Timur,H. Hasan Aroeboesman,2018,5474,212592,1575530,172987,16295
+Nusa Tenggara Timur,H. Hasan Aroeboesman,2019,4836,173343,751820,126707,1116
+Nusa Tenggara Timur,H. Hasan Aroeboesman,2020,3061,110716,333939,190795,0
+Nusa Tenggara Timur,H. Hasan Aroeboesman,2021,3048,173481,328270,163416,0
+Nusa Tenggara Timur,H. Hasan Aroeboesman,2022,2555,110541,421319,290622,0
+Nusa Tenggara Timur,H. Hasan Aroeboesman,2023,2628,107548,511533,255695,0
+Nusa Tenggara Timur,Kabir,2023,600,761,2160,0,0
+Nusa Tenggara Timur,Komodo,2015,4525,175455,1573593,267376,0
+Nusa Tenggara Timur,Komodo,2016,2834,135705,1429824,246397,0
+Nusa Tenggara Timur,Komodo,2017,674,20813,236577,426835,52593
+Nusa Tenggara Timur,Komodo,2018,10094,590109,5286439,802308,2796
+Nusa Tenggara Timur,Komodo,2019,10872,694015,4432833,777381,358
+Nusa Tenggara Timur,Komodo,2020,5811,319994,1491620,660513,0
+Nusa Tenggara Timur,Komodo,2021,5692,363865,0,1981608,0
+Nusa Tenggara Timur,Komodo,2022,7213,590260,2215772,359809,0
+Nusa Tenggara Timur,Komodo,2023,9062,910674,7973889,1744097,0
+Nusa Tenggara Timur,Lede Kalumbang,2015,196,10607,109233,2387,0
+Nusa Tenggara Timur,Lede Kalumbang,2016,2394,159015,1593324,287403,0
+Nusa Tenggara Timur,Lede Kalumbang,2017,4461,242445,2196623,404653,1556
+Nusa Tenggara Timur,Lede Kalumbang,2018,4794,246530,2215958,518757,0
+Nusa Tenggara Timur,Lede Kalumbang,2019,3518,207704,1416890,667840,0
+Nusa Tenggara Timur,Lede Kalumbang,2020,2679,131120,715820,375619,0
+Nusa Tenggara Timur,Lede Kalumbang,2021,2392,98730,411952,490480,0
+Nusa Tenggara Timur,Lede Kalumbang,2022,3063,169642,1200446,716665,0
+Nusa Tenggara Timur,Lede Kalumbang,2023,3244,174644,1477752,504385,0
+Nusa Tenggara Timur,Mali,2015,962,43686,350170,60572,9804
+Nusa Tenggara Timur,Mali,2016,2212,102022,633720,452753,4652
+Nusa Tenggara Timur,Mali,2017,2288,105631,710636,86054,7680
+Nusa Tenggara Timur,Mali,2018,1930,104643,631733,99359,0
+Nusa Tenggara Timur,Mali,2019,2754,98875,576687,185247,9123
+Nusa Tenggara Timur,Mali,2020,1092,53988,145029,137155,6476
+Nusa Tenggara Timur,Mali,2021,940,48866,97999,233525,3763
+Nusa Tenggara Timur,Mali,2022,782,44397,162745,249864,129
+Nusa Tenggara Timur,Mali,2023,722,38762,177906,173347,821
+Nusa Tenggara Timur,Soa,2015,1538,40408,302125,32049,0
+Nusa Tenggara Timur,Soa,2016,1366,40972,290510,16998,0
+Nusa Tenggara Timur,Soa,2017,544,16345,113688,18719,0
+Nusa Tenggara Timur,Soa,2018,2292,77677,549695,57705,0
+Nusa Tenggara Timur,Soa,2019,1972,66132,296142,75782,0
+Nusa Tenggara Timur,Soa,2020,1768,56690,172566,38289,0
+Nusa Tenggara Timur,Soa,2021,1684,44696,130736,35992,0
+Nusa Tenggara Timur,Soa,2022,948,34744,115109,76912,0
+Nusa Tenggara Timur,Soa,2023,1455,38937,197142,51565,0
+Nusa Tenggara Timur,Tardamu,2015,1222,12289,87780,8170,0
+Nusa Tenggara Timur,Tardamu,2016,1286,10482,73736,7108,0
+Nusa Tenggara Timur,Tardamu,2017,2288,105631,710636,86009,7680
+Nusa Tenggara Timur,Tardamu,2018,1338,13984,92318,8320,0
+Nusa Tenggara Timur,Tardamu,2019,1146,11778,69991,7297,0
+Nusa Tenggara Timur,Tardamu,2020,1380,8351,22470,3594,0
+Nusa Tenggara Timur,Tardamu,2021,1204,6572,28022,15666,0
+Nusa Tenggara Timur,Tardamu,2022,780,5834,33558,5012,0
+Nusa Tenggara Timur,Tardamu,2023,1027,8125,48033,328,10
+Nusa Tenggara Timur,Umbu Mehang Kunda,2015,1966,97426,810505,377889,0
+Nusa Tenggara Timur,Umbu Mehang Kunda,2016,1696,84658,660234,258393,0
+Nusa Tenggara Timur,Umbu Mehang Kunda,2017,2688,142923,1144822,437321,0
+Nusa Tenggara Timur,Umbu Mehang Kunda,2018,3376,173740,1350581,532325,0
+Nusa Tenggara Timur,Umbu Mehang Kunda,2019,2912,153514,795853,469787,0
+Nusa Tenggara Timur,Umbu Mehang Kunda,2020,2381,95573,427012,339979,0
+Nusa Tenggara Timur,Umbu Mehang Kunda,2021,2740,107808,421058,374197,0
+Nusa Tenggara Timur,Umbu Mehang Kunda,2022,2175,96787,522733,375721,0
+Nusa Tenggara Timur,Umbu Mehang Kunda,2023,1889,83157,469921,425072,0
+Nusa Tenggara Timur,Wunopito,2015,1258,20932,315494,9242,0
+Nusa Tenggara Timur,Wunopito,2016,532,11710,80236,3847,0
+Nusa Tenggara Timur,Wunopito,2017,0,0,0,0,0
+Nusa Tenggara Timur,Wunopito,2018,896,30221,199154,42883,0
+Nusa Tenggara Timur,Wunopito,2019,760,27099,151893,51351,0
+Nusa Tenggara Timur,Wunopito,2020,232,7761,42210,28659,0
+Nusa Tenggara Timur,Wunopito,2021,214,9418,25354,6947,0
+Nusa Tenggara Timur,Wunopito,2022,465,20772,66113,19921,0
+Nusa Tenggara Timur,Wunopito,2023,362,17331,66360,24417,2
+Papua,Dabra,2015,0,0,0,0,0
+Papua,Dabra,2016,176,1693,76,0,0
+Papua,Dabra,2017,204,1954,109,0,0
+Papua,Dabra,2018,168,1348,48188,2016,0
+Papua,Dabra,2019,220,1939,121703,0,0
+Papua,Dabra,2020,178,1279,83811,0,0
+Papua,Dabra,2021,304,2525,0,196611,0
+Papua,Dabra,2022,318,3346,58217,10,15
+Papua,Dabra,2023,260,2582,31428,4980,1
+Papua,Frans Kaisiepo,2015,8235,257478,2366076,910048,553
+Papua,Frans Kaisiepo,2016,6860,290457,2657236,1083139,282
+Papua,Frans Kaisiepo,2017,6860,340457,3091682,1289551,14
+Papua,Frans Kaisiepo,2018,6481,408432,3803616,1319777,0
+Papua,Frans Kaisiepo,2019,6831,256855,2030440,979363,222
+Papua,Frans Kaisiepo,2020,5288,120686,1107472,563219,11
+Papua,Frans Kaisiepo,2021,3991,144163,1397562,778900,0
+Papua,Frans Kaisiepo,2022,4039,208828,1800907,784332,190
+Papua,Frans Kaisiepo,2023,3325,297529,1808079,801339,0
+Papua,Mararena,2015,26,73,1837,0,0
+Papua,Mararena,2016,24,55,1537,0,0
+Papua,Mararena,2017,16,126,586,0,0
+Papua,Mararena,2018,162,122,898,160,0
+Papua,Mararena,2019,92,135,2272,440,0
+Papua,Mararena,2020,101,221,2445,906,0
+Papua,Mararena,2021,172,309,2092,0,9931
+Papua,Mararena,2022,212,1240,11095,292,1643
+Papua,Mararena,2023,460,1993,4469,0,0
+Papua,Numfor,2015,822,6065,2742,44675,6
+Papua,Numfor,2016,796,5530,2114,40166,77
+Papua,Numfor,2017,690,5035,6507,33581,18
+Papua,Numfor,2018,740,6253,51160,52,245
+Papua,Numfor,2019,438,3338,26050,347,246
+Papua,Numfor,2020,302,1840,18132,1096,60
+Papua,Numfor,2021,494,3105,23025,2270,417
+Papua,Numfor,2022,281,1587,11788,412,191
+Papua,Numfor,2023,416,2950,21311,441,3
+Papua,Senggeh,2015,0,0,0,0,0
+Papua,Senggeh,2016,0,0,0,0,0
+Papua,Senggeh,2017,0,0,0,0,0
+Papua,Senggeh,2018,398,0,0,145170,0
+Papua,Senggeh,2019,746,21,0,360608,0
+Papua,Senggeh,2020,818,119,5638,446367,0
+Papua,Senggeh,2021,590,60,0,355426,0
+Papua,Senggeh,2022,382,17,0,80010,0
+Papua,Senggeh,2023,524,328,0,277571,0
+Papua,Sentani,2015,0,1759928,16731001,169272074,238219
+Papua,Sentani,2016,0,2039003,17168915,87169963,288188
+Papua,Sentani,2017,62608,2039003,20204478,70510759,363031
+Papua,Sentani,2018,61973,2136467,22671300,143775262,413082
+Papua,Sentani,2019,63482,1718382,14446163,126190710,1715923
+Papua,Sentani,2020,60098,790843,5499628,125288451,0
+Papua,Sentani,2021,43903,1275698,11261502,112145942,0
+Papua,Sentani,2022,51341,1552416,15154941,134234567,0
+Papua,Sentani,2023,46037,1727579,14230805,130287636,0
+Papua,Sujarwo Condro Negoro/Stevanus Rumbewas,2015,0,0,0,0,0
+Papua,Sujarwo Condro Negoro/Stevanus Rumbewas,2016,0,0,0,0,0
+Papua,Sujarwo Condro Negoro/Stevanus Rumbewas,2017,0,0,0,0,0
+Papua,Sujarwo Condro Negoro/Stevanus Rumbewas,2018,1596,52087,571077,34690,932
+Papua,Sujarwo Condro Negoro/Stevanus Rumbewas,2019,1430,53162,332362,9377,2524
+Papua,Sujarwo Condro Negoro/Stevanus Rumbewas,2020,708,22867,186749,4112,0
+Papua,Sujarwo Condro Negoro/Stevanus Rumbewas,2021,642,18636,186152,0,0
+Papua,Sujarwo Condro Negoro/Stevanus Rumbewas,2022,550,19616,149274,23802,0
+Papua,Sujarwo Condro Negoro/Stevanus Rumbewas,2023,779,28362,208856,10779,0
+Papua Barat,Abresso,2023,23,0,0,0,0
+Papua Barat,Anggi,2015,1256,58307,330027,237009,0
+Papua Barat,Anggi,2016,4965,276747,2155333,574208,0
+Papua Barat,Anggi,2017,2892,175953,1412235,410876,0
+Papua Barat,Anggi,2018,323,11453,108577,13627,0
+Papua Barat,Anggi,2019,97,375,648,0,0
+Papua Barat,Anggi,2020,78,172,0,0,0
+Papua Barat,Anggi,2021,75,107,104,0,0
+Papua Barat,Anggi,2022,74,115,151,0,0
+Papua Barat,Anggi,2023,95,155,191,0,0
+Papua Barat,Babo,2015,0,0,0,0,0
+Papua Barat,Babo,2016,2160,47302,393022,213958,0
+Papua Barat,Babo,2017,1822,50884,329101,189065,0
+Papua Barat,Babo,2018,2554,78468,325544,159167,0
+Papua Barat,Babo,2019,4063,141639,341951,78728,0
+Papua Barat,Babo,2020,4065,129199,123714,29028,0
+Papua Barat,Babo,2021,2993,92371,2689,1496,0
+Papua Barat,Babo,2022,3792,152419,0,0,0
+Papua Barat,Babo,2023,2779,84072,295946,17194,266
+Papua Barat,Bintuni,2015,1646,10421,75832,21108,2299
+Papua Barat,Bintuni,2016,916,6891,56712,10855,487
+Papua Barat,Bintuni,2017,630,5054,38446,6229,866
+Papua Barat,Bintuni,2018,958,7584,63982,26091,31
+Papua Barat,Bintuni,2019,1078,7014,51034,106872,36
+Papua Barat,Bintuni,2020,616,2447,15358,83273,0
+Papua Barat,Bintuni,2021,608,2769,10788,43734,0
+Papua Barat,Bintuni,2022,552,2521,12352,26492,0
+Papua Barat,Bintuni,2023,568,2532,13850,34117,0
+Papua Barat,Merdey,2015,574,3782,9666,13417,0
+Papua Barat,Merdey,2016,674,5450,10264,7572,0
+Papua Barat,Merdey,2017,44,249,1647,1079,0
+Papua Barat,Merdey,2018,670,5369,33757,4322,0
+Papua Barat,Merdey,2019,256,2057,11536,0,0
+Papua Barat,Merdey,2020,268,1752,9171,566,0
+Papua Barat,Merdey,2021,308,2406,13677,1958,0
+Papua Barat,Merdey,2022,434,2082,10436,539,1
+Papua Barat,Merdey,2023,413,2242,11162,0,0
+Papua Barat,Rendani,2015,8789,414676,3179594,1686844,0
+Papua Barat,Rendani,2016,8838,524489,3819825,1364933,0
+Papua Barat,Rendani,2017,9308,623587,4360217,2614248,0
+Papua Barat,Rendani,2018,9245,608691,4242027,1611042,152
+Papua Barat,Rendani,2019,7607,539087,3592680,2678932,417
+Papua Barat,Rendani,2020,4675,308958,2225115,2711185,4377
+Papua Barat,Rendani,2021,5967,422361,2853570,3252364,0
+Papua Barat,Rendani,2022,6701,553817,3923859,3372234,0
+Papua Barat,Rendani,2023,6092,487312,3699724,3079640,8
+Papua Barat,Torea,2015,1762,51121,524895,58961,0
+Papua Barat,Torea,2016,1622,52197,573511,66106,0
+Papua Barat,Torea,2017,1189,42437,386948,35207,0
+Papua Barat,Torea,2018,1120,58814,435894,73105,126
+Papua Barat,Torea,2019,992,49624,253926,91971,829
+Papua Barat,Torea,2020,4285,63093,88070,43927,0
+Papua Barat,Torea,2021,858,26724,180288,56873,0
+Papua Barat,Torea,2022,1334,66217,422152,65713,0
+Papua Barat,Torea,2023,1363,50595,265874,60539,13
+Papua Barat,Utarom,2015,1325,33238,394152,0,0
+Papua Barat,Utarom,2016,1309,40983,362623,0,0
+Papua Barat,Utarom,2017,2194,71732,479830,168007,0
+Papua Barat,Utarom,2018,1559,67044,612984,0,0
+Papua Barat,Utarom,2019,759,42157,229559,79397,0
+Papua Barat,Utarom,2020,293,16705,122365,84258,0
+Papua Barat,Utarom,2021,732,23438,155265,152876,0
+Papua Barat,Utarom,2022,1287,32773,211138,72868,223
+Papua Barat,Utarom,2023,1426,36242,202785,141674,0
+Papua Barat,Wasior,2015,0,0,0,0,0
+Papua Barat,Wasior,2016,0,0,0,0,0
+Papua Barat,Wasior,2017,126,802,4545,0,894
+Papua Barat,Wasior,2018,1271,2448,11409,2423,0
+Papua Barat,Wasior,2019,170,1350,6464,424,0
+Papua Barat,Wasior,2020,133,1818,10262,1045,0
+Papua Barat,Wasior,2021,390,2357,11310,327,0
+Papua Barat,Wasior,2022,370,2630,13631,127,0
+Papua Barat,Wasior,2023,228,2024,15167,1,0
+Papua Barat Daya,Ayawasi,2015,256,1170,604,23,0
+Papua Barat Daya,Ayawasi,2016,287,1614,2977,101,0
+Papua Barat Daya,Ayawasi,2017,126,710,2066,0,0
+Papua Barat Daya,Ayawasi,2018,250,1247,5095,0,0
+Papua Barat Daya,Ayawasi,2019,213,959,4296,0,0
+Papua Barat Daya,Ayawasi,2020,145,454,2075,56,0
+Papua Barat Daya,Ayawasi,2021,366,2148,10375,644,0
+Papua Barat Daya,Ayawasi,2022,204,714,1687,0,0
+Papua Barat Daya,Ayawasi,2023,178,740,2768,0,2
+Papua Barat Daya,Domine Eduard Osok,2015,13017,699228,5843071,3208200,0
+Papua Barat Daya,Domine Eduard Osok,2016,14897,843162,7358745,2406577,0
+Papua Barat Daya,Domine Eduard Osok,2017,17167,1076974,8268694,1728951,0
+Papua Barat Daya,Domine Eduard Osok,2018,19376,1512060,11734088,6558813,0
+Papua Barat Daya,Domine Eduard Osok,2019,14887,1116173,7589165,4203612,0
+Papua Barat Daya,Domine Eduard Osok,2020,8336,615845,5139261,4817313,2
+Papua Barat Daya,Domine Eduard Osok,2021,9317,759750,5932155,6154466,1
+Papua Barat Daya,Domine Eduard Osok,2022,12130,925362,10767944,7198877,7808
+Papua Barat Daya,Domine Eduard Osok,2023,13408,1068893,11645485,7305299,9307
+Papua Barat Daya,Inanwatan,2015,250,1493,11233,0,0
+Papua Barat Daya,Inanwatan,2016,282,1874,13212,0,0
+Papua Barat Daya,Inanwatan,2017,238,1923,12413,0,0
+Papua Barat Daya,Inanwatan,2018,391,3747,29838,0,0
+Papua Barat Daya,Inanwatan,2019,216,1514,40673,0,0
+Papua Barat Daya,Inanwatan,2020,192,781,4492,0,0
+Papua Barat Daya,Inanwatan,2021,374,2128,13192,0,0
+Papua Barat Daya,Inanwatan,2022,400,2928,18361,0,0
+Papua Barat Daya,Inanwatan,2023,297,2443,17887,0,0
+Papua Barat Daya,Kabare,2015,0,0,0,0,0
+Papua Barat Daya,Kabare,2016,0,0,0,0,0
+Papua Barat Daya,Kabare,2017,0,0,0,0,0
+Papua Barat Daya,Kabare,2018,0,0,0,0,0
+Papua Barat Daya,Kabare,2019,116,858,6039,0,0
+Papua Barat Daya,Kabare,2020,89,496,2981,0,0
+Papua Barat Daya,Kabare,2021,172,767,3327,0,0
+Papua Barat Daya,Kabare,2022,354,2442,15558,5,0
+Papua Barat Daya,Kabare,2023,393,3207,21865,6,0
+Papua Barat Daya,Kambuaya,2015,724,3769,24003,199347,0
+Papua Barat Daya,Kambuaya,2016,556,4029,25584,46027,0
+Papua Barat Daya,Kambuaya,2017,348,2729,19093,0,0
+Papua Barat Daya,Kambuaya,2018,190,1424,11836,32,0
+Papua Barat Daya,Kambuaya,2019,265,2689,21370,0,0
+Papua Barat Daya,Kambuaya,2020,214,1738,14819,400,0
+Papua Barat Daya,Kambuaya,2021,326,2811,21216,1519,0
+Papua Barat Daya,Kambuaya,2022,328,2566,19060,326,0
+Papua Barat Daya,Kambuaya,2023,215,1955,17370,110,0
+Papua Barat Daya,Kebar,2015,258,1123,3135,0,0
+Papua Barat Daya,Kebar,2016,252,1512,3201,0,0
+Papua Barat Daya,Kebar,2017,242,1217,4151,0,0
+Papua Barat Daya,Kebar,2018,254,1026,6784,0,0
+Papua Barat Daya,Kebar,2019,90,449,1611,0,0
+Papua Barat Daya,Kebar,2020,80,238,0,0,0
+Papua Barat Daya,Kebar,2021,180,606,1092,0,0
+Papua Barat Daya,Kebar,2022,184,581,1231,320,0
+Papua Barat Daya,Kebar,2023,254,1650,7289,2,0
+Papua Barat Daya,Marinda,2015,518,2740,17259,0,0
+Papua Barat Daya,Marinda,2016,522,2983,17373,0,0
+Papua Barat Daya,Marinda,2017,1353,25914,144441,0,0
+Papua Barat Daya,Marinda,2018,409,3595,21065,0,0
+Papua Barat Daya,Marinda,2019,234,1088,7588,0,0
+Papua Barat Daya,Marinda,2020,194,758,3679,5,0
+Papua Barat Daya,Marinda,2021,214,839,4419,105,0
+Papua Barat Daya,Marinda,2022,224,1538,5021,0,0
+Papua Barat Daya,Marinda,2023,204,1496,10165,0,0
+Papua Barat Daya,Teminabuan,2015,254,1736,6513,0,0
+Papua Barat Daya,Teminabuan,2016,318,1923,4326,0,0
+Papua Barat Daya,Teminabuan,2017,152,1216,6389,0,0
+Papua Barat Daya,Teminabuan,2018,238,1883,8588,0,0
+Papua Barat Daya,Teminabuan,2019,314,1795,7703,0,0
+Papua Barat Daya,Teminabuan,2020,194,839,3432,0,0
+Papua Barat Daya,Teminabuan,2021,568,4059,21151,428,0
+Papua Barat Daya,Teminabuan,2022,555,4282,22809,600,0
+Papua Barat Daya,Teminabuan,2023,414,3453,20137,329,0
+Papua Barat Daya,Werur,2015,0,0,0,0,0
+Papua Barat Daya,Werur,2016,0,0,0,0,0
+Papua Barat Daya,Werur,2017,0,0,0,0,0
+Papua Barat Daya,Werur,2018,183,877,3559,0,0
+Papua Barat Daya,Werur,2019,228,1851,9537,35,0
+Papua Barat Daya,Werur,2020,86,415,107,0,0
+Papua Barat Daya,Werur,2021,0,0,0,0,0
+Papua Barat Daya,Werur,2022,0,0,0,0,0
+Papua Barat Daya,Werur,2023,0,0,0,0,0
+Papua Pegunungan,Batom,2015,148,518,5937,3057,0
+Papua Pegunungan,Batom,2016,210,1476,10379,1472,0
+Papua Pegunungan,Batom,2017,214,1266,16327,20047,0
+Papua Pegunungan,Batom,2018,288,1454,42001,49715,0
+Papua Pegunungan,Batom,2019,300,1806,29634,48250,0
+Papua Pegunungan,Batom,2020,522,929,15220,197528,0
+Papua Pegunungan,Batom,2021,378,2050,60533,24478,0
+Papua Pegunungan,Batom,2022,212,765,12515,61429,14
+Papua Pegunungan,Batom,2023,272,363,0,112210,0
+Papua Pegunungan,Bokondini,2015,157,483,14290,4057,0
+Papua Pegunungan,Bokondini,2016,196,580,16562,3735,0
+Papua Pegunungan,Bokondini,2017,160,594,12888,4245,0
+Papua Pegunungan,Bokondini,2018,168,415,8323,10255,0
+Papua Pegunungan,Bokondini,2019,16,18,138,1000,0
+Papua Pegunungan,Bokondini,2020,33,4,0,985,0
+Papua Pegunungan,Bokondini,2021,178,1133,20026,3208,0
+Papua Pegunungan,Bokondini,2022,1053,1200,14735,112928,0
+Papua Pegunungan,Bokondini,2023,174,995,12802,7928,0
+Papua Pegunungan,Elelim,2015,1134,3252,0,172913,0
+Papua Pegunungan,Elelim,2016,1142,3416,0,172780,0
+Papua Pegunungan,Elelim,2017,1464,6996,0,186312,0
+Papua Pegunungan,Elelim,2018,409,3595,21065,673282,0
+Papua Pegunungan,Elelim,2019,1133,5190,16795,630398,0
+Papua Pegunungan,Elelim,2020,1792,5459,40580,464004,0
+Papua Pegunungan,Elelim,2021,1848,8459,218738,308469,0
+Papua Pegunungan,Elelim,2022,2108,8902,191308,494536,0
+Papua Pegunungan,Elelim,2023,1919,8667,99514,380226,0
+Papua Pegunungan,Karubaga,2015,1356,10182,30230,0,0
+Papua Pegunungan,Karubaga,2016,2032,9542,18944,0,0
+Papua Pegunungan,Karubaga,2017,756,4245,8795,0,0
+Papua Pegunungan,Karubaga,2018,746,1316,0,0,0
+Papua Pegunungan,Karubaga,2019,960,3876,31816,1267100,0
+Papua Pegunungan,Karubaga,2020,630,3092,29347,1110100,0
+Papua Pegunungan,Karubaga,2021,948,2232,96521,270193,0
+Papua Pegunungan,Karubaga,2022,844,3067,221876,411250,0
+Papua Pegunungan,Karubaga,2023,504,1704,135924,319700,0
+Papua Pegunungan,Kiwirok,2015,0,0,0,0,0
+Papua Pegunungan,Kiwirok,2016,0,0,0,0,0
+Papua Pegunungan,Kiwirok,2017,0,0,0,0,0
+Papua Pegunungan,Kiwirok,2018,564,1416,29833,154420,0
+Papua Pegunungan,Kiwirok,2019,511,1785,50960,213224,0
+Papua Pegunungan,Kiwirok,2020,742,1080,5250,220913,0
+Papua Pegunungan,Kiwirok,2021,584,1619,28280,142432,0
+Papua Pegunungan,Kiwirok,2022,0,0,0,0,0
+Papua Pegunungan,Kiwirok,2023,425,1237,26812,148037,0
+Papua Pegunungan,Nop Goliat Dekai,2015,3018,49934,401262,1058219,0
+Papua Pegunungan,Nop Goliat Dekai,2016,5120,78726,625919,1213283,0
+Papua Pegunungan,Nop Goliat Dekai,2017,4882,90569,862460,1245311,0
+Papua Pegunungan,Nop Goliat Dekai,2018,7236,112590,955577,1792766,0
+Papua Pegunungan,Nop Goliat Dekai,2019,8446,127241,812960,3291470,0
+Papua Pegunungan,Nop Goliat Dekai,2020,6395,61304,580857,2685384,0
+Papua Pegunungan,Nop Goliat Dekai,2021,10217,73848,411421,3075175,0
+Papua Pegunungan,Nop Goliat Dekai,2022,13519,111059,702810,3901258,0
+Papua Pegunungan,Nop Goliat Dekai,2023,10013,93680,702281,3910576,0
+Papua Pegunungan,Oksibil,2015,2935,11071,0,3053136,0
+Papua Pegunungan,Oksibil,2016,2935,11071,0,3053136,0
+Papua Pegunungan,Oksibil,2017,0,0,0,0,0
+Papua Pegunungan,Oksibil,2018,11886,25864,258640,5861500,0
+Papua Pegunungan,Oksibil,2019,1923,37765,319067,3672376,0
+Papua Pegunungan,Oksibil,2020,13674,20436,90268,3212721,0
+Papua Pegunungan,Oksibil,2021,9950,28735,476931,8676238,0
+Papua Pegunungan,Oksibil,2022,5303,35195,249763,6725330,288
+Papua Pegunungan,Oksibil,2023,6664,34989,243546,7258103,6
+Papua Pegunungan,Tiom,2015,502,248,178,0,0
+Papua Pegunungan,Tiom,2016,562,1336,0,0,0
+Papua Pegunungan,Tiom,2017,421,653,0,0,0
+Papua Pegunungan,Tiom,2018,70,116,0,0,0
+Papua Pegunungan,Tiom,2019,322,66,0,113405,0
+Papua Pegunungan,Tiom,2020,54,92,0,780,0
+Papua Pegunungan,Tiom,2021,166,898,1179,1100,0
+Papua Pegunungan,Tiom,2022,230,1207,7912,15556,5
+Papua Pegunungan,Tiom,2023,190,946,3655,0,0
+Papua Pegunungan,Wamena,2015,29046,244006,1992755,98292818,0
+Papua Pegunungan,Wamena,2016,41122,350182,4074692,146586116,0
+Papua Pegunungan,Wamena,2017,28045,291802,3289215,98073651,30195
+Papua Pegunungan,Wamena,2018,41258,388906,2955383,149226994,30522
+Papua Pegunungan,Wamena,2019,37097,333729,2133048,132617458,0
+Papua Pegunungan,Wamena,2020,27953,136257,901412,124341214,0
+Papua Pegunungan,Wamena,2021,26491,132609,669107,118459675,0
+Papua Pegunungan,Wamena,2022,29362,249647,1904737,126005895,4
+Papua Pegunungan,Wamena,2023,28303,293605,2139819,121566750,1252
+Papua Selatan,Bade,2015,270,2200,18307,286,46
+Papua Selatan,Bade,2016,302,2610,15901,461,54
+Papua Selatan,Bade,2017,316,2444,19041,3396,50
+Papua Selatan,Bade,2018,470,4432,36635,0,0
+Papua Selatan,Bade,2019,378,3438,9362,32344,17
+Papua Selatan,Bade,2020,262,1593,14071,0,12
+Papua Selatan,Bade,2021,500,3900,38529,0,0
+Papua Selatan,Bade,2022,401,3984,40824,0,0
+Papua Selatan,Bade,2023,568,5724,65106,0,0
+Papua Selatan,Bomakia,2015,572,3759,25235,7654,0
+Papua Selatan,Bomakia,2016,600,3597,26903,2512,0
+Papua Selatan,Bomakia,2017,393,3139,29072,0,0
+Papua Selatan,Bomakia,2018,476,2957,34918,2351,0
+Papua Selatan,Bomakia,2019,398,3096,30004,3381,0
+Papua Selatan,Bomakia,2020,376,2619,28757,12112,0
+Papua Selatan,Bomakia,2021,460,2677,19032,16314,0
+Papua Selatan,Bomakia,2022,412,3493,35785,0,1
+Papua Selatan,Bomakia,2023,354,3285,37638,641,1
+Papua Selatan,Ewer,2015,256,2862,43154,0,0
+Papua Selatan,Ewer,2016,184,1189,66315,0,0
+Papua Selatan,Ewer,2017,336,3210,239657,0,0
+Papua Selatan,Ewer,2018,942,7863,424436,0,0
+Papua Selatan,Ewer,2019,1626,16404,150696,1351,0
+Papua Selatan,Ewer,2020,1326,12185,130598,7055,0
+Papua Selatan,Ewer,2021,1724,21603,214464,6405,0
+Papua Selatan,Ewer,2022,1232,27364,194348,27682,0
+Papua Selatan,Ewer,2023,1150,29395,218978,30616,0
+Papua Selatan,Kamur,2015,20,143,1340,350,0
+Papua Selatan,Kamur,2016,15,103,851,329,0
+Papua Selatan,Kamur,2017,106,606,7853,0,0
+Papua Selatan,Kamur,2018,334,1963,27175,0,0
+Papua Selatan,Kamur,2019,237,1239,10630,0,0
+Papua Selatan,Kamur,2020,226,1636,17202,0,0
+Papua Selatan,Kamur,2021,376,2559,30067,0,0
+Papua Selatan,Kamur,2022,625,5032,48541,0,0
+Papua Selatan,Kamur,2023,624,5350,53159,0,0
+Papua Selatan,Kepi,2015,1670,15702,347107,33133,0
+Papua Selatan,Kepi,2016,1684,14506,127385,0,0
+Papua Selatan,Kepi,2017,1598,16217,147220,0,0
+Papua Selatan,Kepi,2018,1910,20238,180588,0,0
+Papua Selatan,Kepi,2019,1731,17819,227512,44692,0
+Papua Selatan,Kepi,2020,656,6676,36824,0,0
+Papua Selatan,Kepi,2021,2084,15474,163392,64328,0
+Papua Selatan,Kepi,2022,2511,24592,226233,78138,65
+Papua Selatan,Kepi,2023,3216,32296,322399,109177,0
+Papua Selatan,Kimam,2015,224,2358,22048,5749,0
+Papua Selatan,Kimam,2016,254,2522,25978,3270,0
+Papua Selatan,Kimam,2017,478,4880,48026,9019,0
+Papua Selatan,Kimam,2018,254,2706,33968,0,0
+Papua Selatan,Kimam,2019,192,1922,20129,0,0
+Papua Selatan,Kimam,2020,120,1142,11015,0,0
+Papua Selatan,Kimam,2021,364,2895,33362,0,0
+Papua Selatan,Kimam,2022,344,3640,39239,0,0
+Papua Selatan,Kimam,2023,348,3568,43216,0,119
+Papua Selatan,Mindiptana,2015,308,2134,18291,6670,0
+Papua Selatan,Mindiptana,2016,194,1392,12731,6495,0
+Papua Selatan,Mindiptana,2017,206,1951,24048,487,402
+Papua Selatan,Mindiptana,2018,174,1447,14817,361,576
+Papua Selatan,Mindiptana,2019,130,732,6042,28,202
+Papua Selatan,Mindiptana,2020,30,111,1017,27,4
+Papua Selatan,Mindiptana,2021,2004,243,1701,1223038,0
+Papua Selatan,Mindiptana,2022,3374,750,9521,2057287,0
+Papua Selatan,Mindiptana,2023,1988,966,7213,1177096,0
+Papua Selatan,Mopah,2015,7365,333136,3782570,2542366,73875
+Papua Selatan,Mopah,2016,7028,364629,3889241,3179780,75342
+Papua Selatan,Mopah,2017,7757,410630,4232848,3387434,67609
+Papua Selatan,Mopah,2018,8358,442568,4370106,3374688,79270
+Papua Selatan,Mopah,2019,6604,335690,2656594,2170051,54460
+Papua Selatan,Mopah,2020,3955,156698,1308934,1138607,36242
+Papua Selatan,Mopah,2021,6416,217065,2187014,2575231,47965
+Papua Selatan,Mopah,2022,6901,261862,2776210,2764183,56858
+Papua Selatan,Mopah,2023,8173,304926,3014724,2810852,87932
+Papua Selatan,Okaba,2015,462,4248,32873,0,0
+Papua Selatan,Okaba,2016,424,3816,32305,0,0
+Papua Selatan,Okaba,2017,462,4248,32873,0,0
+Papua Selatan,Okaba,2018,416,3858,31484,0,0
+Papua Selatan,Okaba,2019,322,2535,21078,0,0
+Papua Selatan,Okaba,2020,198,983,7818,0,0
+Papua Selatan,Okaba,2021,370,2191,19860,0,0
+Papua Selatan,Okaba,2022,220,2374,27450,0,0
+Papua Selatan,Okaba,2023,260,2690,31555,0,0
+Papua Selatan,Senggo,2015,366,3345,25737,4930,0
+Papua Selatan,Senggo,2016,386,5759,40994,3052,0
+Papua Selatan,Senggo,2017,274,2484,28132,267,0
+Papua Selatan,Senggo,2018,520,5127,53813,888,0
+Papua Selatan,Senggo,2019,422,3841,38149,146,0
+Papua Selatan,Senggo,2020,246,1799,16908,0,0
+Papua Selatan,Senggo,2021,475,3231,42511,0,0
+Papua Selatan,Senggo,2022,622,5494,62619,200,0
+Papua Selatan,Senggo,2023,555,5602,67320,348,0
+Papua Selatan,Tanah Merah,2015,4162,5714,47569,783216,0
+Papua Selatan,Tanah Merah,2016,9251,16669,107789,4252011,0
+Papua Selatan,Tanah Merah,2017,10348,29103,215500,5630583,0
+Papua Selatan,Tanah Merah,2018,11024,41039,275188,4896317,0
+Papua Selatan,Tanah Merah,2019,11506,53724,318966,5629222,0
+Papua Selatan,Tanah Merah,2020,12336,26425,194986,6270790,0
+Papua Selatan,Tanah Merah,2021,9061,23393,148013,4685165,0
+Papua Selatan,Tanah Merah,2022,8651,36757,244427,3666125,0
+Papua Selatan,Tanah Merah,2023,7613,42613,318758,3077836,0
+Papua Tengah,Akimuga,2015,0,0,0,0,0
+Papua Tengah,Akimuga,2016,98,659,11416,0,0
+Papua Tengah,Akimuga,2017,182,553,10158,0,0
+Papua Tengah,Akimuga,2018,132,729,4034,0,0
+Papua Tengah,Akimuga,2019,132,971,7705,0,0
+Papua Tengah,Akimuga,2020,102,747,5098,0,0
+Papua Tengah,Akimuga,2021,188,863,8460,0,0
+Papua Tengah,Akimuga,2022,434,1350,75459,46083,0
+Papua Tengah,Akimuga,2023,372,1432,27157,10213,0
+Papua Tengah,Bilorai,2015,11760,18567,80375,3672405,0
+Papua Tengah,Bilorai,2016,12531,10778,37417,4417270,0
+Papua Tengah,Bilorai,2017,9603,1613,13688,3826214,0
+Papua Tengah,Bilorai,2018,6486,6436,58099,3342920,0
+Papua Tengah,Bilorai,2019,9442,12662,65828,3692893,0
+Papua Tengah,Bilorai,2020,6272,9945,43609,3008030,0
+Papua Tengah,Bilorai,2021,7637,9228,55095,3855060,0
+Papua Tengah,Bilorai,2022,7015,15134,98101,3464323,68
+Papua Tengah,Bilorai,2023,6910,25710,145588,3032750,0
+Papua Tengah,Enarotali,2015,1330,1700,16600,250070,0
+Papua Tengah,Enarotali,2016,3446,2439,22000,4147200,0
+Papua Tengah,Enarotali,2017,2312,2301,368000,558200,0
+Papua Tengah,Enarotali,2018,1840,2838,428650,265850,0
+Papua Tengah,Enarotali,2019,2432,4340,109000,641250,0
+Papua Tengah,Enarotali,2020,1124,1500,115500,122800,0
+Papua Tengah,Enarotali,2021,1970,10046,83513,96320,0
+Papua Tengah,Enarotali,2022,2027,17135,85501,990,0
+Papua Tengah,Enarotali,2023,2094,18062,158911,2500,0
+Papua Tengah,Ilaga,2015,0,0,0,0,0
+Papua Tengah,Ilaga,2016,7646,6847,531241,4012280,0
+Papua Tengah,Ilaga,2017,9844,10113,407337,5267092,0
+Papua Tengah,Ilaga,2018,10504,10554,423561,5616809,0
+Papua Tengah,Ilaga,2019,13304,10910,562975,6798585,0
+Papua Tengah,Ilaga,2020,9600,9698,94022,5430403,0
+Papua Tengah,Ilaga,2021,8185,12849,151902,5207937,0
+Papua Tengah,Ilaga,2022,6119,13634,185496,3587375,0
+Papua Tengah,Ilaga,2023,7845,19402,218316,4286580,0
+Papua Tengah,Illu,2015,588,2291,24920,5233,0
+Papua Tengah,Illu,2016,588,3380,9246,68347,0
+Papua Tengah,Illu,2017,532,3006,81568,22043,0
+Papua Tengah,Illu,2018,288,1579,42928,16150,0
+Papua Tengah,Illu,2019,370,2097,33856,22271,0
+Papua Tengah,Illu,2020,342,997,16006,97439,0
+Papua Tengah,Illu,2021,435,3196,67991,113331,0
+Papua Tengah,Illu,2022,763,4481,52356,136875,4
+Papua Tengah,Illu,2023,1142,4324,74458,420396,162
+Papua Tengah,Kokonau,2015,336,760,0,0,0
+Papua Tengah,Kokonau,2016,244,757,0,0,0
+Papua Tengah,Kokonau,2017,266,1029,0,0,0
+Papua Tengah,Kokonau,2018,98,576,0,0,0
+Papua Tengah,Kokonau,2019,104,576,0,0,0
+Papua Tengah,Kokonau,2020,76,23,173,0,0
+Papua Tengah,Kokonau,2021,102,123,73,0,0
+Papua Tengah,Kokonau,2022,99,221,4236,0,0
+Papua Tengah,Kokonau,2023,108,288,861,0,0
+Papua Tengah,Moanamani,2015,718,7085,64770,0,0
+Papua Tengah,Moanamani,2016,688,7543,193799,0,0
+Papua Tengah,Moanamani,2017,590,6429,118767,0,0
+Papua Tengah,Moanamani,2018,374,1658,62813,0,0
+Papua Tengah,Moanamani,2019,414,1852,47119,0,0
+Papua Tengah,Moanamani,2020,353,1907,11774,12858,0
+Papua Tengah,Moanamani,2021,292,1828,24972,0,0
+Papua Tengah,Moanamani,2022,334,2889,27244,5089,0
+Papua Tengah,Moanamani,2023,350,2921,24419,7381,0
+Papua Tengah,Mozes Kilangin,2015,11108,220342,2575888,4063785,2533
+Papua Tengah,Mozes Kilangin,2016,23500,426134,4971187,8752653,39057
+Papua Tengah,Mozes Kilangin,2017,19006,369724,3949741,8832253,29172
+Papua Tengah,Mozes Kilangin,2018,40173,780206,8864170,25829989,48625
+Papua Tengah,Mozes Kilangin,2019,18939,78346,844521,14855422,0
+Papua Tengah,Mozes Kilangin,2020,18215,172795,103267,18391037,0
+Papua Tengah,Mozes Kilangin,2021,21893,277892,3428664,20020553,0
+Papua Tengah,Mozes Kilangin,2022,8718,118787,1671714,4062152,0
+Papua Tengah,Mozes Kilangin,2023,14966,297944,3481765,6692008,2
+Papua Tengah,Mulia,2015,3118,9878,97862,51278,0
+Papua Tengah,Mulia,2016,3852,18325,200787,112641,0
+Papua Tengah,Mulia,2017,5492,9143,88100,48398,0
+Papua Tengah,Mulia,2018,4614,11506,56075,173680,0
+Papua Tengah,Mulia,2019,4938,837,5407,18078,0
+Papua Tengah,Mulia,2020,4160,4355,72305,847713,0
+Papua Tengah,Mulia,2021,4206,13972,168102,1760873,0
+Papua Tengah,Mulia,2022,5661,25613,224950,1600782,157
+Papua Tengah,Mulia,2023,5592,24227,225798,1847748,0
+Papua Tengah,Nabire,2015,22541,141106,911856,4954905,0
+Papua Tengah,Nabire,2016,20787,147619,1167372,3168479,0
+Papua Tengah,Nabire,2017,14953,160729,1219776,1696786,0
+Papua Tengah,Nabire,2018,17764,221468,1675028,2095517,0
+Papua Tengah,Nabire,2019,16294,225749,1457297,3923026,0
+Papua Tengah,Nabire,2020,11182,110368,714952,3761730,0
+Papua Tengah,Nabire,2021,7492,180769,1349147,2058237,1
+Papua Tengah,Nabire,2022,12625,172534,935411,3608696,0
+Papua Tengah,Nabire,2023,12722,187483,997641,3205651,0
+Papua Tengah,Obano,2023,0,0,0,0,0
+Papua Tengah,Tsinga,2023,174,836,11036,0,0
+Papua Tengah,Waghete,2015,708,5562,160492,25915,0
+Papua Tengah,Waghete,2016,816,5937,112916,8323,0
+Papua Tengah,Waghete,2017,610,4359,63297,0,0
+Papua Tengah,Waghete,2018,728,4984,40031,0,0
+Papua Tengah,Waghete,2019,940,6144,44704,0,0
+Papua Tengah,Waghete,2020,902,6913,47982,3653,0
+Papua Tengah,Waghete,2021,1294,11530,74806,400,0
+Papua Tengah,Waghete,2022,1317,11798,83363,6482,0
+Papua Tengah,Waghete,2023,994,8132,56705,4874,24
+Papua Tengah,Wangbe,2023,22,134,2312,0,0
+Riau,Japura,2015,801,40,0,0,0
+Riau,Japura,2016,20,37,211,0,0
+Riau,Japura,2017,84,3317,23312,0,0
+Riau,Japura,2018,4133,5620,25729,0,0
+Riau,Japura,2019,1686,5371,18889,0,0
+Riau,Japura,2020,2,0,0,0,0
+Riau,Japura,2021,0,0,0,0,0
+Riau,Japura,2022,0,0,0,0,0
+Riau,Japura,2023,73,159,1,0,0
+Riau,Pinang Kampai,2015,1174,46645,412370,12851,0
+Riau,Pinang Kampai,2016,1956,61100,508943,29754,0
+Riau,Pinang Kampai,2017,3324,122916,788706,26357,0
+Riau,Pinang Kampai,2018,3840,115532,675254,12678,0
+Riau,Pinang Kampai,2019,3606,110611,453753,9505,0
+Riau,Pinang Kampai,2020,1129,36056,153865,0,0
+Riau,Pinang Kampai,2021,404,918,16391,0,0
+Riau,Pinang Kampai,2022,174,445,3685,0,0
+Riau,Pinang Kampai,2023,46,109,0,0,0
+Riau,Sultan Syarif Haroen Setia Negara,2015,1304,7337,32374,0,0
+Riau,Sultan Syarif Haroen Setia Negara,2016,1290,7120,33372,0,0
+Riau,Sultan Syarif Haroen Setia Negara,2017,810,4876,23773,0,0
+Riau,Sultan Syarif Haroen Setia Negara,2018,808,4989,22161,0,0
+Riau,Sultan Syarif Haroen Setia Negara,2019,824,5115,22558,0,0
+Riau,Sultan Syarif Haroen Setia Negara,2020,395,1937,5870,0,0
+Riau,Sultan Syarif Haroen Setia Negara,2021,436,1358,1079,0,0
+Riau,Sultan Syarif Haroen Setia Negara,2022,694,2746,1598,0,0
+Riau,Sultan Syarif Haroen Setia Negara,2023,631,2661,6932,0,0
+Riau,Sultan Syarif Kasim II,2015,17241,2502911,0,9308472,229897
+Riau,Sultan Syarif Kasim II,2016,23527,3173590,22153947,10409520,312015
+Riau,Sultan Syarif Kasim II,2017,23527,3575768,25415284,17105154,385558
+Riau,Sultan Syarif Kasim II,2018,28406,3803566,26338269,22715782,779935
+Riau,Sultan Syarif Kasim II,2019,29648,2801711,15169897,18130380,310287
+Riau,Sultan Syarif Kasim II,2020,24063,1299673,6998117,17821415,60764
+Riau,Sultan Syarif Kasim II,2021,12623,1202778,9474888,14456250,2172998
+Riau,Sultan Syarif Kasim II,2022,17517,2199496,16749576,14147882,64568
+Riau,Sultan Syarif Kasim II,2023,19949,2409771,17807841,17002114,94457
+Riau,Tempuling,2015,0,0,0,0,0
+Riau,Tempuling,2016,0,0,0,0,0
+Riau,Tempuling,2017,0,0,0,0,0
+Riau,Tempuling,2018,88,650,2513,0,0
+Riau,Tempuling,2019,84,547,2827,0,0
+Riau,Tempuling,2020,40,162,863,0,0
+Riau,Tempuling,2021,224,427,2707,0,0
+Riau,Tempuling,2022,0,0,0,0,0
+Riau,Tempuling,2023,0,0,0,0,0
+Riau,Tuanku Tambusai,2015,97,499,960,0,4
+Riau,Tuanku Tambusai,2016,80,322,0,0,0
+Riau,Tuanku Tambusai,2017,106,535,2170,0,0
+Riau,Tuanku Tambusai,2018,104,380,3143,0,0
+Riau,Tuanku Tambusai,2019,88,813,6065,0,0
+Riau,Tuanku Tambusai,2020,72,444,4023,0,0
+Riau,Tuanku Tambusai,2021,0,0,0,0,0
+Riau,Tuanku Tambusai,2022,170,1159,8939,0,0
+Riau,Tuanku Tambusai,2023,106,1019,8572,0,0
+Sulawesi Barat,Tampa Padang,2015,1971,82117,403553,0,0
+Sulawesi Barat,Tampa Padang,2016,2240,85198,476464,0,0
+Sulawesi Barat,Tampa Padang,2017,2994,170866,949556,0,0
+Sulawesi Barat,Tampa Padang,2018,3314,171815,976976,6718,0
+Sulawesi Barat,Tampa Padang,2019,2600,129457,496394,24567,0
+Sulawesi Barat,Tampa Padang,2020,1326,53617,193536,29189,0
+Sulawesi Barat,Tampa Padang,2021,1672,42772,184649,170534,0
+Sulawesi Barat,Tampa Padang,2022,1304,51463,226206,51828,0
+Sulawesi Barat,Tampa Padang,2023,1181,54473,243191,37445,0
+Sulawesi Selatan,Andi Jemma,2015,824,7776,66472,15258,0
+Sulawesi Selatan,Andi Jemma,2016,1073,9380,104030,35404,0
+Sulawesi Selatan,Andi Jemma,2017,1115,10231,90843,49874,0
+Sulawesi Selatan,Andi Jemma,2018,2211,12428,143502,839734,0
+Sulawesi Selatan,Andi Jemma,2019,2065,10101,101383,904759,0
+Sulawesi Selatan,Andi Jemma,2020,1689,8303,74336,885509,0
+Sulawesi Selatan,Andi Jemma,2021,2046,10205,97291,784016,0
+Sulawesi Selatan,Andi Jemma,2022,1987,10081,94957,919774,0
+Sulawesi Selatan,Andi Jemma,2023,1648,10504,94221,595099,0
+Sulawesi Selatan,Arung Palakka,2015,546,1419,7388,0,0
+Sulawesi Selatan,Arung Palakka,2016,856,959,4279,0,0
+Sulawesi Selatan,Arung Palakka,2017,124,40,84,188,0
+Sulawesi Selatan,Arung Palakka,2018,0,0,0,0,0
+Sulawesi Selatan,Arung Palakka,2019,0,0,0,0,0
+Sulawesi Selatan,Arung Palakka,2020,0,0,0,0,0
+Sulawesi Selatan,Arung Palakka,2021,4,38,0,0,0
+Sulawesi Selatan,Arung Palakka,2022,92,507,2226,0,0
+Sulawesi Selatan,Arung Palakka,2023,370,3045,17211,0,0
+Sulawesi Selatan,H. Aroepala,2015,752,16151,74366,0,0
+Sulawesi Selatan,H. Aroepala,2016,719,24023,116648,0,0
+Sulawesi Selatan,H. Aroepala,2017,950,41303,192164,0,0
+Sulawesi Selatan,H. Aroepala,2018,1336,69009,328515,0,0
+Sulawesi Selatan,H. Aroepala,2019,1358,64714,184559,0,0
+Sulawesi Selatan,H. Aroepala,2020,524,24761,37375,0,0
+Sulawesi Selatan,H. Aroepala,2021,290,9699,34513,0,0
+Sulawesi Selatan,H. Aroepala,2022,108,4624,13807,0,0
+Sulawesi Selatan,H. Aroepala,2023,216,2642,11248,0,2
+Sulawesi Selatan,Lagaligo,2015,0,0,0,0,0
+Sulawesi Selatan,Lagaligo,2016,574,8384,40796,0,0
+Sulawesi Selatan,Lagaligo,2017,776,48347,285763,3885,0
+Sulawesi Selatan,Lagaligo,2018,1276,68586,470934,13822,0
+Sulawesi Selatan,Lagaligo,2019,884,47201,225905,56560,0
+Sulawesi Selatan,Lagaligo,2020,596,20213,77797,46359,0
+Sulawesi Selatan,Lagaligo,2021,466,15538,82090,31226,0
+Sulawesi Selatan,Lagaligo,2022,480,20452,123382,3367,0
+Sulawesi Selatan,Lagaligo,2023,707,30618,165503,1791,0
+Sulawesi Selatan,Pongtiku,2015,726,2252,11654,0,0
+Sulawesi Selatan,Pongtiku,2016,542,3883,126280,0,0
+Sulawesi Selatan,Pongtiku,2017,1303,18777,112755,260,0
+Sulawesi Selatan,Pongtiku,2018,224,1892,11425,854,0
+Sulawesi Selatan,Pongtiku,2019,184,837,7287,173,0
+Sulawesi Selatan,Pongtiku,2020,378,8293,34116,0,0
+Sulawesi Selatan,Pongtiku,2021,582,16252,98956,0,0
+Sulawesi Selatan,Pongtiku,2022,598,20626,113201,0,0
+Sulawesi Selatan,Pongtiku,2023,693,20965,128464,0,0
+Sulawesi Selatan,Rampi,2015,1002,10305,59399,0,0
+Sulawesi Selatan,Rampi,2016,491,11404,54652,0,0
+Sulawesi Selatan,Rampi,2017,778,6920,67923,18075,0
+Sulawesi Selatan,Rampi,2018,898,6318,60328,78565,0
+Sulawesi Selatan,Rampi,2019,588,5184,50638,410880,0
+Sulawesi Selatan,Rampi,2020,998,4703,48554,330537,0
+Sulawesi Selatan,Rampi,2021,798,5536,56897,375515,0
+Sulawesi Selatan,Rampi,2022,520,5263,50110,438990,0
+Sulawesi Selatan,Rampi,2023,730,4364,42027,285380,0
+Sulawesi Selatan,Seko,2015,816,9311,87542,4819,0
+Sulawesi Selatan,Seko,2016,756,6392,56581,11222,0
+Sulawesi Selatan,Seko,2017,1107,7929,84662,14227,0
+Sulawesi Selatan,Seko,2018,1100,10221,115391,16698,0
+Sulawesi Selatan,Seko,2019,913,8944,92913,4438,0
+Sulawesi Selatan,Seko,2020,1213,5114,42258,515137,0
+Sulawesi Selatan,Seko,2021,1049,6009,54707,376590,0
+Sulawesi Selatan,Seko,2022,835,7059,63423,510605,0
+Sulawesi Selatan,Seko,2023,1030,6831,68392,300129,0
+Sulawesi Selatan,Sorowako,2023,198,10325,84253,11074,0
+Sulawesi Selatan,Sultan Hasanuddin,2015,87618,7099885,64192679,52914485,269267
+Sulawesi Selatan,Sultan Hasanuddin,2016,99533,8253065,79824467,56935667,150047
+Sulawesi Selatan,Sultan Hasanuddin,2017,99533,9353348,94526763,68026786,126982
+Sulawesi Selatan,Sultan Hasanuddin,2018,112647,10327305,100844127,75450628,204799
+Sulawesi Selatan,Sultan Hasanuddin,2019,117125,8294590,56462405,52009067,278312
+Sulawesi Selatan,Sultan Hasanuddin,2020,96230,4707703,28831113,65562118,84058
+Sulawesi Selatan,Sultan Hasanuddin,2021,67353,4998184,39644214,77561798,55484
+Sulawesi Selatan,Sultan Hasanuddin,2022,77387,7227277,65471635,82180472,28515
+Sulawesi Selatan,Sultan Hasanuddin,2023,80234,10147460,69331677,78165042,11579
+Sulawesi Selatan,Toraja,2020,378,0,0,0,0
+Sulawesi Selatan,Toraja,2021,582,0,0,0,0
+Sulawesi Selatan,Toraja,2022,598,0,0,0,0
+Sulawesi Selatan,Toraja,2023,693,0,0,0,0
+Sulawesi Tengah,Indonesia Morowali Industrial Park (IMIP),2023,1057,88040,1064102,9,9
+Sulawesi Tengah,Kasiguncu,2015,840,28959,191409,2451,0
+Sulawesi Tengah,Kasiguncu,2016,1872,149421,1424353,334452,13816
+Sulawesi Tengah,Kasiguncu,2017,736,30482,194637,11885,0
+Sulawesi Tengah,Kasiguncu,2018,716,26426,174944,13228,0
+Sulawesi Tengah,Kasiguncu,2019,668,23293,115086,27618,0
+Sulawesi Tengah,Kasiguncu,2020,250,5551,20089,6712,0
+Sulawesi Tengah,Kasiguncu,2021,52,513,2285,0,0
+Sulawesi Tengah,Kasiguncu,2022,6,74,0,0,0
+Sulawesi Tengah,Kasiguncu,2023,6,50,33,0,0
+Sulawesi Tengah,Morowali,2023,174,193054,1367911,128533,4
+Sulawesi Tengah,Mutiara Sis Al Jufri,2015,6368,745147,8278114,3432711,110822
+Sulawesi Tengah,Mutiara Sis Al Jufri,2016,11872,1094544,12965372,3552637,150717
+Sulawesi Tengah,Mutiara Sis Al Jufri,2017,11848,1052204,11494785,6331966,160550
+Sulawesi Tengah,Mutiara Sis Al Jufri,2018,13347,1340900,10678705,7188691,74306
+Sulawesi Tengah,Mutiara Sis Al Jufri,2019,12699,1177050,5915878,7044948,381977
+Sulawesi Tengah,Mutiara Sis Al Jufri,2020,5007,442527,2095840,6561390,130502
+Sulawesi Tengah,Mutiara Sis Al Jufri,2021,5518,435812,2926897,9940350,0
+Sulawesi Tengah,Mutiara Sis Al Jufri,2022,7291,655764,5430556,12055684,0
+Sulawesi Tengah,Mutiara Sis Al Jufri,2023,7736,758864,6359263,11022682,4
+Sulawesi Tengah,Pogogul,2015,324,6216,31061,0,0
+Sulawesi Tengah,Pogogul,2016,1517,79134,160262,0,0
+Sulawesi Tengah,Pogogul,2017,555,28023,163308,0,0
+Sulawesi Tengah,Pogogul,2018,652,26951,162643,0,0
+Sulawesi Tengah,Pogogul,2019,648,25631,51579,0,0
+Sulawesi Tengah,Pogogul,2020,158,5385,9606,0,0
+Sulawesi Tengah,Pogogul,2021,28,832,1280,0,0
+Sulawesi Tengah,Pogogul,2022,24,556,1996,0,0
+Sulawesi Tengah,Pogogul,2023,0,0,0,0,0
+Sulawesi Tengah,Sultan Bantilan,2015,533,20295,131411,0,0
+Sulawesi Tengah,Sultan Bantilan,2016,694,29971,179278,0,0
+Sulawesi Tengah,Sultan Bantilan,2017,636,37998,229258,10921,0
+Sulawesi Tengah,Sultan Bantilan,2018,748,32540,191054,12555,0
+Sulawesi Tengah,Sultan Bantilan,2019,796,28772,90101,28704,0
+Sulawesi Tengah,Sultan Bantilan,2020,192,7522,21864,6406,0
+Sulawesi Tengah,Sultan Bantilan,2021,93,2724,11320,40,0
+Sulawesi Tengah,Sultan Bantilan,2022,168,6389,35018,55,0
+Sulawesi Tengah,Sultan Bantilan,2023,112,3468,27255,0,12
+Sulawesi Tengah,Syukuran Aminuddin Amir,2015,3754,226502,1837095,843980,0
+Sulawesi Tengah,Syukuran Aminuddin Amir,2016,5714,335729,2794097,698919,0
+Sulawesi Tengah,Syukuran Aminuddin Amir,2017,5740,357278,2592756,1049115,0
+Sulawesi Tengah,Syukuran Aminuddin Amir,2018,4841,321215,779331,298394,0
+Sulawesi Tengah,Syukuran Aminuddin Amir,2019,4006,268930,1374009,672036,107705
+Sulawesi Tengah,Syukuran Aminuddin Amir,2020,2019,112948,745136,566793,4154
+Sulawesi Tengah,Syukuran Aminuddin Amir,2021,1716,121653,952313,963608,0
+Sulawesi Tengah,Syukuran Aminuddin Amir,2022,1990,169682,1338795,1096933,0
+Sulawesi Tengah,Syukuran Aminuddin Amir,2023,1822,171910,1444485,862421,0
+Sulawesi Tengah,Tanjung Api,2015,318,1781,8952,0,0
+Sulawesi Tengah,Tanjung Api,2016,1750,29773,197898,0,0
+Sulawesi Tengah,Tanjung Api,2017,1452,61480,341387,0,0
+Sulawesi Tengah,Tanjung Api,2018,738,27537,165502,0,0
+Sulawesi Tengah,Tanjung Api,2019,364,10260,26695,0,0
+Sulawesi Tengah,Tanjung Api,2020,30,308,1673,0,0
+Sulawesi Tengah,Tanjung Api,2021,236,1762,19740,0,0
+Sulawesi Tengah,Tanjung Api,2022,102,592,3551,0,0
+Sulawesi Tengah,Tanjung Api,2023,221,2135,9857,0,0
+Sulawesi Tenggara,Betoambari,2015,2292,122301,627089,151336,0
+Sulawesi Tenggara,Betoambari,2016,2529,152478,910179,219293,0
+Sulawesi Tenggara,Betoambari,2017,4325,242333,1406428,167705,0
+Sulawesi Tenggara,Betoambari,2018,4961,268331,1136032,289367,0
+Sulawesi Tenggara,Betoambari,2019,3171,172224,488129,250121,0
+Sulawesi Tenggara,Betoambari,2020,2259,110845,334009,134294,0
+Sulawesi Tenggara,Betoambari,2021,2277,103664,449261,168471,0
+Sulawesi Tenggara,Betoambari,2022,1905,99186,530757,188095,0
+Sulawesi Tenggara,Betoambari,2023,1584,79726,454551,149941,0
+Sulawesi Tenggara,Haluoleo,2015,8300,886816,6550498,3241931,280274
+Sulawesi Tenggara,Haluoleo,2016,9970,1241328,804524,594446,23088
+Sulawesi Tenggara,Haluoleo,2017,12080,1473897,9803942,6481387,306351
+Sulawesi Tenggara,Haluoleo,2018,12430,1544643,10231254,6212511,34998
+Sulawesi Tenggara,Haluoleo,2019,9809,1240804,5987395,6604542,361492
+Sulawesi Tenggara,Haluoleo,2020,6572,651083,2660809,7331599,192221
+Sulawesi Tenggara,Haluoleo,2021,7210,660298,3426226,10265712,263173
+Sulawesi Tenggara,Haluoleo,2022,7394,912833,6575899,11877229,274379
+Sulawesi Tenggara,Haluoleo,2023,7704,1038690,5169320,4505614,11282
+Sulawesi Tenggara,Maranggo,2023,23,5403,240727,0,4
+Sulawesi Tenggara,Matahora,2015,0,0,0,0,0
+Sulawesi Tenggara,Matahora,2016,0,0,0,0,0
+Sulawesi Tenggara,Matahora,2017,0,0,0,0,0
+Sulawesi Tenggara,Matahora,2018,1132,60487,305453,28270,0
+Sulawesi Tenggara,Matahora,2019,747,43954,118934,28889,0
+Sulawesi Tenggara,Matahora,2020,559,26152,41375,33432,0
+Sulawesi Tenggara,Matahora,2021,460,19897,45664,122833,0
+Sulawesi Tenggara,Matahora,2022,424,14410,48810,37612,0
+Sulawesi Tenggara,Matahora,2023,158,9011,40227,461,0
+Sulawesi Tenggara,Sangia Nibandera,2015,2214,114655,713796,604,0
+Sulawesi Tenggara,Sangia Nibandera,2016,2224,113004,748096,0,0
+Sulawesi Tenggara,Sangia Nibandera,2017,1540,95586,585773,0,0
+Sulawesi Tenggara,Sangia Nibandera,2018,1804,99438,617014,0,0
+Sulawesi Tenggara,Sangia Nibandera,2019,2346,114008,507143,39158,0
+Sulawesi Tenggara,Sangia Nibandera,2020,1192,58923,211353,30182,0
+Sulawesi Tenggara,Sangia Nibandera,2021,938,45532,176729,33143,0
+Sulawesi Tenggara,Sangia Nibandera,2022,1240,64043,293046,48882,0
+Sulawesi Tenggara,Sangia Nibandera,2023,1712,71198,335082,59649,0
+Sulawesi Tenggara,Sugimanuru,2015,0,0,0,0,0
+Sulawesi Tenggara,Sugimanuru,2016,0,0,0,0,0
+Sulawesi Tenggara,Sugimanuru,2017,0,0,0,0,0
+Sulawesi Tenggara,Sugimanuru,2018,1056,52643,383286,3000,0
+Sulawesi Tenggara,Sugimanuru,2019,240,28638,34704,4348,0
+Sulawesi Tenggara,Sugimanuru,2020,358,17523,38918,15121,0
+Sulawesi Tenggara,Sugimanuru,2021,332,12775,43186,13763,0
+Sulawesi Tenggara,Sugimanuru,2022,284,12073,54159,19782,0
+Sulawesi Tenggara,Sugimanuru,2023,160,5496,26556,8420,0
+Sulawesi Utara,Melonguane,2015,310,17340,91019,0,0
+Sulawesi Utara,Melonguane,2016,436,27755,127778,0,0
+Sulawesi Utara,Melonguane,2017,638,38450,180884,2197,0
+Sulawesi Utara,Melonguane,2018,756,40323,174850,1941,4371
+Sulawesi Utara,Melonguane,2019,580,30126,52717,3145,4408
+Sulawesi Utara,Melonguane,2020,269,12055,16924,3766,159
+Sulawesi Utara,Melonguane,2021,116,4205,6508,2745,0
+Sulawesi Utara,Melonguane,2022,262,8857,14854,782,0
+Sulawesi Utara,Melonguane,2023,258,6670,13290,3470,0
+Sulawesi Utara,Miangas,2015,0,0,0,0,0
+Sulawesi Utara,Miangas,2016,0,0,0,0,0
+Sulawesi Utara,Miangas,2017,0,0,0,0,0
+Sulawesi Utara,Miangas,2018,112,3824,24363,0,0
+Sulawesi Utara,Miangas,2019,100,2590,5627,0,0
+Sulawesi Utara,Miangas,2020,38,643,1220,0,0
+Sulawesi Utara,Miangas,2021,0,0,0,0,0
+Sulawesi Utara,Miangas,2022,8,123,0,0,0
+Sulawesi Utara,Miangas,2023,8,258,497,0,0
+Sulawesi Utara,Naha,2015,368,19399,102438,2987,0
+Sulawesi Utara,Naha,2016,314,16725,77508,3031,0
+Sulawesi Utara,Naha,2017,498,26811,119154,7298,0
+Sulawesi Utara,Naha,2018,726,33925,147571,10493,0
+Sulawesi Utara,Naha,2019,606,25426,46952,16574,0
+Sulawesi Utara,Naha,2020,216,7139,12360,4390,0
+Sulawesi Utara,Naha,2021,91,1937,3550,74,0
+Sulawesi Utara,Naha,2022,516,6731,19357,0,8
+Sulawesi Utara,Naha,2023,445,5312,23693,0,15
+Sulawesi Utara,Sam Ratulangi,2015,20300,2032841,18682787,12125303,914304
+Sulawesi Utara,Sam Ratulangi,2016,25494,2496898,21795745,11925257,868792
+Sulawesi Utara,Sam Ratulangi,2017,25494,2538177,21743228,14535856,534550
+Sulawesi Utara,Sam Ratulangi,2018,26184,2485549,21236404,14941701,237791
+Sulawesi Utara,Sam Ratulangi,2019,25226,1943309,11851343,13219028,62284
+Sulawesi Utara,Sam Ratulangi,2020,19865,889302,5597427,14940907,16684
+Sulawesi Utara,Sam Ratulangi,2021,11525,889411,7171170,16065668,8782
+Sulawesi Utara,Sam Ratulangi,2022,13094,1211233,11239376,15791252,1937
+Sulawesi Utara,Sam Ratulangi,2023,15311,1499866,13985743,13825766,1856
+Sumatera Barat,Minangkabau,2015,20123,2928889,0,9372979,92016
+Sumatera Barat,Minangkabau,2016,24020,3379517,28205438,15036034,3637
+Sumatera Barat,Minangkabau,2017,24020,3662324,31348666,16088375,9625
+Sumatera Barat,Minangkabau,2018,25683,3820300,31795925,18491734,475713
+Sumatera Barat,Minangkabau,2019,27523,2687165,16119186,13428718,183588
+Sumatera Barat,Minangkabau,2020,21643,1170290,6689028,10716284,0
+Sumatera Barat,Minangkabau,2021,10313,1075033,8122669,10054298,204278
+Sumatera Barat,Minangkabau,2022,14227,1863220,16414869,8432004,0
+Sumatera Barat,Minangkabau,2023,15686,2102660,18097869,8361721,0
+Sumatera Barat,Rokot / Mentawai,2015,252,1164,5922,0,0
+Sumatera Barat,Rokot / Mentawai,2016,146,543,2682,0,0
+Sumatera Barat,Rokot / Mentawai,2017,142,574,2986,0,0
+Sumatera Barat,Rokot / Mentawai,2018,202,929,5432,0,0
+Sumatera Barat,Rokot / Mentawai,2019,62,246,741,0,0
+Sumatera Barat,Rokot / Mentawai,2020,82,183,675,0,0
+Sumatera Barat,Rokot / Mentawai,2021,244,244,5045,0,0
+Sumatera Barat,Rokot / Mentawai,2022,218,1350,6496,0,0
+Sumatera Barat,Rokot / Mentawai,2023,254,2038,11462,0,0
+Sumatera Selatan,Atung Bungsu,2023,633,771,1615,0,0
+Sumatera Selatan,S.M. Badaruddin II,2015,25576,3275515,0,14170927,285822
+Sumatera Selatan,S.M. Badaruddin II,2016,32745,3769136,23161653,14740244,420355
+Sumatera Selatan,S.M. Badaruddin II,2017,32745,4419757,30413450,16397899,256857
+Sumatera Selatan,S.M. Badaruddin II,2018,40236,4898212,32863653,19646185,517618
+Sumatera Selatan,S.M. Badaruddin II,2019,43672,3709377,20520240,13999754,178708
+Sumatera Selatan,S.M. Badaruddin II,2020,35535,1351241,6796885,6171757,10731
+Sumatera Selatan,S.M. Badaruddin II,2021,12414,1042853,5561415,5656196,4251
+Sumatera Selatan,S.M. Badaruddin II,2022,17260,2048125,19529957,5296816,1291
+Sumatera Selatan,S.M. Badaruddin II,2023,19294,2721041,20168644,5092822,789
+Sumatera Selatan,Silampari,2015,0,54171,423113,11038,0
+Sumatera Selatan,Silampari,2016,0,49846,395245,24334,0
+Sumatera Selatan,Silampari,2017,0,143955,999381,64490,0
+Sumatera Selatan,Silampari,2018,2141,200409,1359870,112364,0
+Sumatera Selatan,Silampari,2019,2126,176396,1057147,137956,0
+Sumatera Selatan,Silampari,2020,632,47235,305403,51911,0
+Sumatera Selatan,Silampari,2021,207,17901,138598,7944,0
+Sumatera Selatan,Silampari,2022,340,42866,350764,1080,0
+Sumatera Selatan,Silampari,2023,642,84067,674477,5993,0
+Sumatera Utara,Aek Godang,2015,232,10852,9690,77585,2
+Sumatera Utara,Aek Godang,2016,454,17181,75196,16334,10
+Sumatera Utara,Aek Godang,2017,664,33116,184905,0,0
+Sumatera Utara,Aek Godang,2018,624,24507,126964,2497,0
+Sumatera Utara,Aek Godang,2019,690,21559,45256,16674,0
+Sumatera Utara,Aek Godang,2020,190,6262,11526,6468,0
+Sumatera Utara,Aek Godang,2021,2,0,0,0,0
+Sumatera Utara,Aek Godang,2022,4,18,0,0,0
+Sumatera Utara,Aek Godang,2023,6,155,0,0,0
+Sumatera Utara,Binaka,2015,5288,244949,1617642,1725,0
+Sumatera Utara,Binaka,2016,6748,331473,1107810,9920,0
+Sumatera Utara,Binaka,2017,6198,308414,2138494,44389,0
+Sumatera Utara,Binaka,2018,5610,297011,2081276,66632,0
+Sumatera Utara,Binaka,2019,5610,293186,1544392,137068,0
+Sumatera Utara,Binaka,2020,3758,159683,643157,1004321,0
+Sumatera Utara,Binaka,2021,4062,182054,656490,716512,0
+Sumatera Utara,Binaka,2022,4391,215362,1029131,461373,0
+Sumatera Utara,Binaka,2023,4089,217899,1083238,410541,0
+Sumatera Utara,Dr. Ferdinand L. Tobing,2015,2511,124310,271343,677351,0
+Sumatera Utara,Dr. Ferdinand L. Tobing,2016,3104,159842,990754,113406,0
+Sumatera Utara,Dr. Ferdinand L. Tobing,2017,3156,163178,1105968,225369,0
+Sumatera Utara,Dr. Ferdinand L. Tobing,2018,3156,164437,1091907,303240,0
+Sumatera Utara,Dr. Ferdinand L. Tobing,2019,2128,125936,713617,167789,0
+Sumatera Utara,Dr. Ferdinand L. Tobing,2020,1338,52768,297294,86159,0
+Sumatera Utara,Dr. Ferdinand L. Tobing,2021,790,25430,195063,35963,0
+Sumatera Utara,Dr. Ferdinand L. Tobing,2022,1158,49429,248695,46523,0
+Sumatera Utara,Dr. Ferdinand L. Tobing,2023,1178,53609,267359,43668,0
+Sumatera Utara,Kualanamu,2015,49358,6251374,0,37413257,377438
+Sumatera Utara,Kualanamu,2016,56177,7091906,79552256,39892710,1936317
+Sumatera Utara,Kualanamu,2017,56177,7564920,63363979,48339007,1855019
+Sumatera Utara,Kualanamu,2018,64915,7833254,66089094,50184931,7052237
+Sumatera Utara,Kualanamu,2019,63070,5534576,37741906,44945912,1819738
+Sumatera Utara,Kualanamu,2020,48590,2791551,17460244,47375962,92447
+Sumatera Utara,Kualanamu,2021,31138,2873496,22266349,57863827,21093
+Sumatera Utara,Kualanamu,2022,43455,4835314,44270698,49897905,11753
+Sumatera Utara,Kualanamu,2023,43629,5280124,46770990,45915511,16446
+Sumatera Utara,Lasondre,2015,1740,7436,69517,104,0
+Sumatera Utara,Lasondre,2016,2152,9423,87819,1889,0
+Sumatera Utara,Lasondre,2017,992,8490,94093,0,0
+Sumatera Utara,Lasondre,2018,1248,10700,136181,398,0
+Sumatera Utara,Lasondre,2019,658,5489,95665,0,0
+Sumatera Utara,Lasondre,2020,654,3855,34202,380,0
+Sumatera Utara,Lasondre,2021,669,4781,38542,0,0
+Sumatera Utara,Lasondre,2022,848,7680,86276,1866,0
+Sumatera Utara,Lasondre,2023,1040,9269,118681,17612,35
+Sumatera Utara,Raja Sisingamangaraja XII,2015,953,17765,0,0,204
+Sumatera Utara,Raja Sisingamangaraja XII,2016,2693,150777,1309487,12258,920
+Sumatera Utara,Raja Sisingamangaraja XII,2017,2693,277457,2515034,121847,0
+Sumatera Utara,Raja Sisingamangaraja XII,2018,3757,418544,3787624,350167,0
+Sumatera Utara,Raja Sisingamangaraja XII,2019,4757,349231,2913904,712662,0
+Sumatera Utara,Raja Sisingamangaraja XII,2020,3459,171490,1629530,1267630,0
+Sumatera Utara,Raja Sisingamangaraja XII,2021,2185,205428,2011060,2469475,0
+Sumatera Utara,Raja Sisingamangaraja XII,2022,2382,300527,2906255,2951468,0
+Sumatera Utara,Raja Sisingamangaraja XII,2023,3310,448141,4317154,3521586,1
+Sumatera Utara,Sibisa,2015,0,0,0,0,0
+Sumatera Utara,Sibisa,2016,0,0,0,0,0
+Sumatera Utara,Sibisa,2017,0,0,0,0,0
+Sumatera Utara,Sibisa,2018,0,0,0,0,0
+Sumatera Utara,Sibisa,2019,0,0,0,0,0
+Sumatera Utara,Sibisa,2020,82,171,937,0,0
+Sumatera Utara,Sibisa,2021,106,610,3545,0,0
+Sumatera Utara,Sibisa,2022,102,890,5867,0,0
+Sumatera Utara,Sibisa,2023,104,910,6248,0,0
